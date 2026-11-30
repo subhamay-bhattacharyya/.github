@@ -3110,7 +3110,7 @@
       "branches": 4,
       "open_prs": 3,
       "latest_release_tag": "v1.1.0",
-      "size_mb": "246 KB"
+      "size_mb": "250 KB"
     },
     {
       "name": "cfn-deploy-wf",
@@ -3125,7 +3125,7 @@
       "branches": 5,
       "open_prs": 4,
       "latest_release_tag": "v1.4.0",
-      "size_mb": "436 KB"
+      "size_mb": "446 KB"
     },
     {
       "name": "cfn-delete-action",
@@ -3155,7 +3155,7 @@
       "branches": 4,
       "open_prs": 3,
       "latest_release_tag": "v1.0.0",
-      "size_mb": "225 KB"
+      "size_mb": "229 KB"
     },
     {
       "name": "cfn-ci-build-reusable-wf",
