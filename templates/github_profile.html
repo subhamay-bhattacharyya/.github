@@ -1,6 +1,6 @@
 # Subhamay Bhattacharyya
 
-### Hi there 👋, I am Subhamay Bhattacharyya, 7x AWS, 1x Azure, 2x GitHub and 1x HashiCorp Terraform, 4 x Snowflake and 1 x Databricks Certified, 2 x Astronomer and 5x Atlassian Certified Data Engineer and a AWS Cloud Enthusiast
+### Hi there 👋, I am Subhamay Bhattacharyya, 8x AWS, 1x Azure, 2x GitHub and 1x HashiCorp Terraform, 4 x Snowflake and 1 x Databricks Certified, 2 x Astronomer and 5x Atlassian Certified Data Engineer and a AWS Cloud Enthusiast
 
 <div align="center">
   <img src="https://avatars.githubusercontent.com/u/142895397?v=4" alt="Profile Picture" width="200" style="border: 3px solid #293950ca; border-radius: 20px; padding: 5px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);" />
@@ -156,11 +156,6 @@ To design and operate **cloud platforms that are secure, automated, observable, 
 
 ---
 
-{% set branch_icon = '<img src="https://raw.githubusercontent.com/primer/octicons/main/icons/git-branch-16.svg" alt="branch" width="14" />' %}
-{% set issue_icon = '<img src="https://raw.githubusercontent.com/primer/octicons/main/icons/issue-opened-16.svg" alt="issue" width="14" />' %}
-{% set pr_icon = '<img src="https://raw.githubusercontent.com/primer/octicons/main/icons/git-pull-request-16.svg" alt="pr" width="14" />' %}
-{% set size_icon = '<img src="https://raw.githubusercontent.com/primer/octicons/main/icons/database-16.svg" alt="size" width="12" />' %}
-
 ## 📦 Repository Categories
 
 **Legend:** ⚪ Initialized &nbsp; 🟡 In Progress &nbsp; 🟢 Complete &nbsp; 🔴 Blocked
@@ -170,8 +165,8 @@ To design and operate **cloud platforms that are secure, automated, observable, 
 
 <summary><h3 style="display: inline;"><span style="font-family: 'Arial Black', 'Impact', sans-serif; font-weight: 700; text-shadow: 2px 2px 4px rgba(0,0,0,0.3);">☁️ {{ category }} ({{ repositories|length }})</span></h3></summary>
 
-| # | Repository | Description | {{ branch_icon }} |{{ issue_icon }}|{{ pr_icon }}| {{ size_icon }}|
-|---|------------|-------------|-------------------|----------------|-------------|----------------|
+| # | Repository | Description |
+|---|------------|-------------|
 {% for repo in repositories -%}
 {% set branches = repo.branches if repo.branches is not none else 0 -%}
 {% set issues = repo.open_issues if repo.open_issues is not none else 0 -%}
@@ -179,6 +174,7 @@ To design and operate **cloud platforms that are secure, automated, observable, 
 {% set repo_path = (repo.html_url | replace('https://github.com/', '') | trim('/')) if repo.html_url else '' -%}
 {% set repo_owner = repo_path.split('/') | first if repo_path else '' -%}
 {% set repo_name = repo_path.split('/') | last if repo_path else '' -%}
+{% set repo_base = 'https://github.com/' ~ repo_owner ~ '/' ~ repo_name -%}
 {% set release_badge = 'https://github.com/' ~ repo_owner ~ '/' ~ repo_name ~ '/actions/workflows/ci.yaml/badge.svg' -%}
 {% set has_release = repo.latest_release_tag is not none and repo.latest_release_tag != '' -%}
 {% set maturity_value = (repo.maturity or 'unknown') | string | trim | lower -%}
@@ -203,7 +199,11 @@ To design and operate **cloud platforms that are secure, automated, observable, 
 {% set last_commit_badge = 'https://img.shields.io/github/last-commit/' ~ repo_owner ~ '/' ~ repo_name -%}
 {% set release_date_badge = 'https://img.shields.io/github/release-date/' ~ repo_owner ~ '/' ~ repo_name -%}
 {% set release_tag_badge = 'https://img.shields.io/github/v/release/' ~ repo_owner ~ '/' ~ repo_name ~ '?label=Tag' -%}
-{% set size = repo.size_mb if repo.size_mb else '0' -%}
+{% set forks_badge = 'https://img.shields.io/github/forks/' ~ repo_owner ~ '/' ~ repo_name ~ '?style=flat-square&logo=github' -%}
+{% set issues_badge = 'https://img.shields.io/github/issues/' ~ repo_owner ~ '/' ~ repo_name ~ '?style=flat-square' -%}
+{% set prs_badge = 'https://img.shields.io/github/issues-pr/' ~ repo_owner ~ '/' ~ repo_name ~ '?style=flat-square' -%}
+{% set size_badge = 'https://img.shields.io/github/repo-size/' ~ repo_owner ~ '/' ~ repo_name ~ '?style=flat-square' -%}
+{% set branches_badge = 'https://img.shields.io/badge/branches-' ~ branches ~ '-blue?style=flat-square' -%}
 {% set s = (repo.status or 'unknown') | lower -%}
 {% if s in ['complete'] -%}
 {% set status_icon = '🟢' -%}
@@ -225,7 +225,7 @@ To design and operate **cloud platforms that are secure, automated, observable, 
 {% else -%}
 {% set release_badge_display = '<span style="color:#6b7280; font-size:11px;">Not available</span>' -%}
 {% endif -%}
-| {{ loop.index }} | {{ status_icon }} [{{ repo.name | plain_text }}]({{ repo.html_url | repo_url }}) <br> {{ release_badge_display }}&nbsp;![Release Tag]({{ release_tag_badge }})| {{ (repo.description or '—') | plain_text }}{% if clean_note %} <sub><br>📝 {{ clean_note }}</sub>{% endif %}<br>{{ maturity_badge_display }}&nbsp;![Last Commit]({{ last_commit_badge }})&nbsp;![Release Date]({{ release_date_badge }}) | {{ branches }} | {{ issues }} | {{ prs }} | {{ size }} |
+| {{ loop.index }} | {{ status_icon }} [{{ repo.name | plain_text }}]({{ repo.html_url | repo_url }}) | {{ (repo.description or '—') | plain_text }}{% if clean_note %} <sub><br>📝 {{ clean_note }}</sub>{% endif %}<br>{{ release_badge_display }}&nbsp;·&nbsp;![Release Tag]({{ release_tag_badge }})&nbsp;·&nbsp;{{ maturity_badge_display }}&nbsp;·&nbsp;![Last Commit]({{ last_commit_badge }})&nbsp;·&nbsp;![Release Date]({{ release_date_badge }})&nbsp;·&nbsp;[![Forks]({{ forks_badge }})]({{ repo_base }}/network/members)&nbsp;·&nbsp;[![Issues]({{ issues_badge }})]({{ repo_base }}/issues)&nbsp;·&nbsp;[![Pull requests]({{ prs_badge }})]({{ repo_base }}/pulls)&nbsp;·&nbsp;[![Size]({{ size_badge }})]({{ repo_base }})&nbsp;·&nbsp;![Branches]({{ branches_badge }}) |
 {% endfor %}
 
 </details>
