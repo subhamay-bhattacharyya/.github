@@ -45,7 +45,7 @@ def plain_text(value) -> str:
     text = re.sub(r"\s+", " ", text).strip()
 
     if text.lower() in {"not available", "n/a", "na"}:
-        return "Not available"
+        return "&nbsp;"
 
     return text
 
