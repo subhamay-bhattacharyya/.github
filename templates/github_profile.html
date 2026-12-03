@@ -165,8 +165,8 @@ To design and operate **cloud platforms that are secure, automated, observable, 
 
 <summary><h3 style="display: inline;"><span style="font-family: 'Arial Black', 'Impact', sans-serif; font-weight: 700; text-shadow: 2px 2px 4px rgba(0,0,0,0.3);">☁️ {{ category }} ({{ repositories|length }})</span></h3></summary>
 
-| # | Repository | Description |
-|---|------------|-------------|
+| # | Repositories |
+|---|--------------|
 {% for repo in repositories -%}
 {% set branches = repo.branches if repo.branches is not none else 0 -%}
 {% set issues = repo.open_issues if repo.open_issues is not none else 0 -%}
@@ -195,11 +195,11 @@ To design and operate **cloud platforms that are secure, automated, observable, 
   'unknown': ['Unknown', '6b7280']
 } -%}
 {% set maturity_label = maturity_map.get(maturity_value, [maturity_value.replace('_', ' ') | title, '6b7280']) -%}
-{% set maturity_badge_display = '<img src="https://img.shields.io/badge/' ~ (maturity_label[0] | replace(' ', '%20')) ~ '-' ~ maturity_label[1] ~ '?style=flat" alt="Maturity: ' ~ maturity_label[0] ~ '" />' -%}
+{% set name_badge = 'https://img.shields.io/static/v1?label=' ~ (repo.name | plain_text | urlencode) ~ '&message=' ~ (maturity_label[0] | urlencode) ~ '&color=' ~ maturity_label[1] ~ '&logo=github' -%}
 {% set last_commit_badge = 'https://img.shields.io/github/last-commit/' ~ repo_owner ~ '/' ~ repo_name -%}
 {% set release_date_badge = 'https://img.shields.io/github/release-date/' ~ repo_owner ~ '/' ~ repo_name -%}
 {% set release_tag_badge = 'https://img.shields.io/github/v/release/' ~ repo_owner ~ '/' ~ repo_name ~ '?label=Tag' -%}
-{% set forks_badge = 'https://img.shields.io/github/forks/' ~ repo_owner ~ '/' ~ repo_name ~ '?style=flat-square&logo=github' -%}
+{% set forks_badge = 'https://img.shields.io/github/forks/' ~ repo_owner ~ '/' ~ repo_name ~ '?style=flat-square' -%}
 {% set issues_badge = 'https://img.shields.io/github/issues/' ~ repo_owner ~ '/' ~ repo_name ~ '?style=flat-square' -%}
 {% set prs_badge = 'https://img.shields.io/github/issues-pr/' ~ repo_owner ~ '/' ~ repo_name ~ '?style=flat-square' -%}
 {% set size_badge = 'https://img.shields.io/github/repo-size/' ~ repo_owner ~ '/' ~ repo_name ~ '?style=flat-square' -%}
@@ -225,7 +225,7 @@ To design and operate **cloud platforms that are secure, automated, observable, 
 {% else -%}
 {% set release_badge_display = '<span style="color:#6b7280; font-size:11px;">Not available</span>' -%}
 {% endif -%}
-| {{ loop.index }} | {{ status_icon }} [{{ repo.name | plain_text }}]({{ repo.html_url | repo_url }}) | {{ (repo.description or '—') | plain_text }}{% if clean_note %} <sub><br>📝 {{ clean_note }}</sub>{% endif %}<br>{{ release_badge_display }}&nbsp;·&nbsp;![Release Tag]({{ release_tag_badge }})&nbsp;·&nbsp;{{ maturity_badge_display }}&nbsp;·&nbsp;![Last Commit]({{ last_commit_badge }})&nbsp;·&nbsp;![Release Date]({{ release_date_badge }})&nbsp;·&nbsp;[![Forks]({{ forks_badge }})]({{ repo_base }}/network/members)&nbsp;·&nbsp;[![Issues]({{ issues_badge }})]({{ repo_base }}/issues)&nbsp;·&nbsp;[![Pull requests]({{ prs_badge }})]({{ repo_base }}/pulls)&nbsp;·&nbsp;[![Size]({{ size_badge }})]({{ repo_base }})&nbsp;·&nbsp;![Branches]({{ branches_badge }}) |
+| {{ loop.index }} | {{ status_icon }} [![{{ repo.name | plain_text }}]({{ name_badge }})]({{ repo.html_url | repo_url }})<br>{{ (repo.description or '—') | plain_text }}{% if clean_note %} <sub><br>📝 {{ clean_note }}</sub>{% endif %}<br>{{ release_badge_display }}&nbsp;![Release Tag]({{ release_tag_badge }})&nbsp;![Last Commit]({{ last_commit_badge }})&nbsp;![Release Date]({{ release_date_badge }})&nbsp;[![Forks]({{ forks_badge }})]({{ repo_base }}/network/members)&nbsp;[![Issues]({{ issues_badge }})]({{ repo_base }}/issues)&nbsp;[![Pull requests]({{ prs_badge }})]({{ repo_base }}/pulls)&nbsp;[![Size]({{ size_badge }})]({{ repo_base }})&nbsp;![Branches]({{ branches_badge }}) |
 {% endfor %}
 
 </details>
