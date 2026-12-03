@@ -1182,7 +1182,7 @@
       "branches": 1,
       "open_prs": 0,
       "latest_release_tag": "v1.3.0",
-      "size_mb": "357 KB"
+      "size_mb": "423 KB"
     },
     {
       "name": "cfn-nested-aws-iam-roles-policies",
@@ -1287,7 +1287,7 @@
       "branches": 2,
       "open_prs": 0,
       "latest_release_tag": null,
-      "size_mb": "300 KB"
+      "size_mb": "366 KB"
     },
     {
       "name": "cfn-nested-aws-subnets",
