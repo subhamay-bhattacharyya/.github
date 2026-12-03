@@ -1658,11 +1658,11 @@
       "maturity": "experimental",
       "notes": "None",
       "last_updated": "<br><sub><img alt=\"2026-12-03\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--12--03-22c55e?style=flat\" title=\"2026-12-03\" /></sub>",
-      "open_issues": 1,
-      "branches": 2,
-      "open_prs": 1,
+      "open_issues": 0,
+      "branches": 1,
+      "open_prs": 0,
       "latest_release_tag": null,
-      "size_mb": "0 KB"
+      "size_mb": "280 KB"
     },
     {
       "name": "cfn-nested-aws-agentcore-gateway",
@@ -1673,11 +1673,11 @@
       "maturity": "experimental",
       "notes": "None",
       "last_updated": "<br><sub><img alt=\"2026-12-03\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--12--03-22c55e?style=flat\" title=\"2026-12-03\" /></sub>",
-      "open_issues": 3,
-      "branches": 4,
-      "open_prs": 3,
+      "open_issues": 0,
+      "branches": 1,
+      "open_prs": 0,
       "latest_release_tag": null,
-      "size_mb": "0 KB"
+      "size_mb": "280 KB"
     },
     {
       "name": "cfn-nested-aws-agentcore-memory",
@@ -1688,11 +1688,11 @@
       "maturity": "experimental",
       "notes": "None",
       "last_updated": "<br><sub><img alt=\"2026-12-03\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--12--03-22c55e?style=flat\" title=\"2026-12-03\" /></sub>",
-      "open_issues": 3,
-      "branches": 4,
-      "open_prs": 3,
+      "open_issues": 0,
+      "branches": 1,
+      "open_prs": 0,
       "latest_release_tag": null,
-      "size_mb": "0 KB"
+      "size_mb": "280 KB"
     },
     {
       "name": "cfn-nested-aws-agentcore-identity",
@@ -1703,11 +1703,11 @@
       "maturity": "experimental",
       "notes": "None",
       "last_updated": "<br><sub><img alt=\"2026-12-03\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--12--03-22c55e?style=flat\" title=\"2026-12-03\" /></sub>",
-      "open_issues": 3,
-      "branches": 4,
-      "open_prs": 3,
+      "open_issues": 0,
+      "branches": 1,
+      "open_prs": 0,
       "latest_release_tag": null,
-      "size_mb": "0 KB"
+      "size_mb": "280 KB"
     },
     {
       "name": "cfn-nested-aws-agentcore-policy",
@@ -1718,11 +1718,11 @@
       "maturity": "experimental",
       "notes": "None",
       "last_updated": "<br><sub><img alt=\"2026-12-03\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--12--03-22c55e?style=flat\" title=\"2026-12-03\" /></sub>",
-      "open_issues": 3,
-      "branches": 4,
-      "open_prs": 3,
+      "open_issues": 0,
+      "branches": 1,
+      "open_prs": 0,
       "latest_release_tag": null,
-      "size_mb": "0 KB"
+      "size_mb": "280 KB"
     },
     {
       "name": "cfn-nested-aws-agentcore-browser",
@@ -1733,11 +1733,11 @@
       "maturity": "experimental",
       "notes": "None",
       "last_updated": "<br><sub><img alt=\"2026-12-03\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--12--03-22c55e?style=flat\" title=\"2026-12-03\" /></sub>",
-      "open_issues": 3,
-      "branches": 4,
-      "open_prs": 3,
+      "open_issues": 0,
+      "branches": 1,
+      "open_prs": 0,
       "latest_release_tag": null,
-      "size_mb": "0 KB"
+      "size_mb": "280 KB"
     }
   ],
   "GCP / Snowflake / Databricks (Terraform)": [
