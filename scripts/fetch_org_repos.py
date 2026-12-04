@@ -3,6 +3,7 @@
 import os
 import sys
 import json
+import time
 import requests
 from urllib.parse import quote
 from typing import Dict, List, Optional
@@ -274,7 +275,11 @@ def fetch_open_pr_count(org: str, repo: str) -> int:
     total_count = 0
 
     while True:
-        resp = requests.get(url, headers=github_headers(), params=params)
+        for attempt in range(3):
+            resp = requests.get(url, headers=github_headers(), params=params)
+            if not 500 <= resp.status_code < 600 or attempt == 2:
+                break
+            time.sleep(2**attempt)
 
         if resp.status_code == 404:
             return 0
