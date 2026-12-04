@@ -712,12 +712,12 @@
     {
       "name": "elara-bedrock-agentcore-agent",
       "html_url": "https://github.com/subhamay-bhattacharyya/elara-bedrock-agentcore-agent",
-      "description": "\ud83c\udfd7\ufe0f Production-ready customer service AI agent (Elara) for a sample e-commerce company, built on Amazon Bedrock AgentCore. Covers the agent runtime, Bedrock Knowledge Bases for policy grounding, tool integration through AgentCore Gateway, memory, Cognito authentication, policy-engine guardrails, and AgentCore Browser for shipment tracking.",
+      "description": "\ud83c\udfd7\ufe0f \ud83c\udfda\ufe0f Production-ready customer service AI agent (Elara) for a sample e-commerce company, built on Amazon Bedrock AgentCore. Covers the agent runtime, Bedrock Knowledge Bases for policy grounding, tool integration through AgentCore Gateway, memory, Cognito authentication, policy-engine guardrails, and AgentCore Browser for shipment tracking.",
       "status": "Initialized",
       "cloud_service_provider": "AWS",
       "maturity": "experimental",
       "notes": "Not Available",
-      "last_updated": "<br><sub><img alt=\"2026-11-04\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--11--04-eab308?style=flat\" title=\"2026-11-04\" /></sub>",
+      "last_updated": "<br><sub><img alt=\"2026-12-04\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--12--04-22c55e?style=flat\" title=\"2026-12-04\" /></sub>",
       "open_issues": 1,
       "branches": 2,
       "open_prs": 0,
@@ -727,12 +727,12 @@
     {
       "name": "elara-backend-microservice",
       "html_url": "https://github.com/subhamay-bhattacharyya/elara-backend-microservice",
-      "description": "CloudFormation-deployed sample backend microservice built on AWS Lambda, Amazon API Gateway, and Amazon DynamoDB. Exposes REST APIs for products, orders, returns, and shipment tracking, and serves as the tool backend for the Elara agent, which reaches it through AgentCore Gateway.\ud83c\udfd7\ufe0f ",
+      "description": "\ud83c\udfd7\ufe0f  \ud83c\udfda\ufe0f Elara Customer Support AI Agent :: CloudFormation-deployed sample backend microservice built on AWS Lambda, Amazon API Gateway, and Amazon DynamoDB. Exposes REST APIs for products, orders, returns, and shipment tracking, and serves as the tool backend for the Elara agent, which reaches it through AgentCore Gateway.",
       "status": "Initialized",
       "cloud_service_provider": "AWS",
       "maturity": "experimental",
       "notes": "Not Available",
-      "last_updated": "<br><sub><img alt=\"2026-11-04\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--11--04-eab308?style=flat\" title=\"2026-11-04\" /></sub>",
+      "last_updated": "<br><sub><img alt=\"2026-12-04\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--12--04-22c55e?style=flat\" title=\"2026-12-04\" /></sub>",
       "open_issues": 1,
       "branches": 2,
       "open_prs": 0,
@@ -753,6 +753,36 @@
       "open_prs": 0,
       "latest_release_tag": null,
       "size_mb": "92 KB"
+    },
+    {
+      "name": "elara-agent-container",
+      "html_url": "https://github.com/subhamay-bhattacharyya/elara-agent-container",
+      "description": "\ud83c\udfd7\ufe0f Elara Customer Support AI Agent :: Dockerfile, Amazon ECR repository, and GitHub Actions workflow for building and pushing the Elara customer service agent image to Amazon ECR.",
+      "status": "Initialized",
+      "cloud_service_provider": "AWS",
+      "maturity": "experimental",
+      "notes": "Not Available",
+      "last_updated": "<br><sub><img alt=\"2026-12-04\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--12--04-22c55e?style=flat\" title=\"2026-12-04\" /></sub>",
+      "open_issues": 0,
+      "branches": 1,
+      "open_prs": 0,
+      "latest_release_tag": null,
+      "size_mb": "0 KB"
+    },
+    {
+      "name": "elara-agentcore-platform",
+      "html_url": "https://github.com/subhamay-bhattacharyya/elara-agentcore-platform",
+      "description": "\ud83c\udfd7\ufe0f Elara Customer Support AI Agent ::  Infrastructure for the Elara agent on Amazon Bedrock AgentCore, covering the AgentCore Runtime, Gateway, Memory, and Identity, plus the supporting Cognito, Knowledge Base, and Policy Engine configuration.",
+      "status": "Initialized",
+      "cloud_service_provider": "AWS",
+      "maturity": "experimental",
+      "notes": "Not Available",
+      "last_updated": "<br><sub><img alt=\"2026-12-04\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--12--04-22c55e?style=flat\" title=\"2026-12-04\" /></sub>",
+      "open_issues": 0,
+      "branches": 1,
+      "open_prs": 0,
+      "latest_release_tag": null,
+      "size_mb": "0 KB"
     }
   ],
   "AWS Networking Labs": [
@@ -2524,6 +2554,21 @@
       "open_prs": 2,
       "latest_release_tag": "v1.1.0",
       "size_mb": "668 KB"
+    },
+    {
+      "name": "ecr-build-push-reusable-wf",
+      "html_url": "https://github.com/subhamay-bhattacharyya-gha/ecr-build-push-reusable-wf",
+      "description": "\ud83c\udfd7\ufe0f Reusable GitHub Actions workflow that builds a Docker image (arm64 by default) and pushes it to Amazon ECR. Takes the AWS account, region, and ECR repository as inputs and authenticates via OIDC. Caller workflows pass the repo name and role ARN.",
+      "status": "Initiated",
+      "cloud_service_provider": null,
+      "maturity": "experimental",
+      "notes": "Not Available",
+      "last_updated": "<br><sub><img alt=\"2026-12-04\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--12--04-22c55e?style=flat\" title=\"2026-12-04\" /></sub>",
+      "open_issues": 2,
+      "branches": 3,
+      "open_prs": 2,
+      "latest_release_tag": null,
+      "size_mb": "0 KB"
     }
   ],
   "GitHub Reusable Action / Workflow( Stable )": [
