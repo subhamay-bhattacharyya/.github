@@ -1602,7 +1602,7 @@
       "branches": 5,
       "open_prs": 3,
       "latest_release_tag": null,
-      "size_mb": "219 KB"
+      "size_mb": "222 KB"
     },
     {
       "name": "cfn-nested-aws-ssm-parameter",
