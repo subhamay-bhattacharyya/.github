@@ -1392,7 +1392,7 @@
       "branches": 2,
       "open_prs": 0,
       "latest_release_tag": null,
-      "size_mb": "222 KB"
+      "size_mb": "226 KB"
     },
     {
       "name": "cfn-nested-aws-s3-bucket",
