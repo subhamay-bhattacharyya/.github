@@ -1392,7 +1392,7 @@
       "branches": 2,
       "open_prs": 0,
       "latest_release_tag": null,
-      "size_mb": "356 KB"
+      "size_mb": "359 KB"
     },
     {
       "name": "cfn-nested-aws-s3-bucket",
@@ -1452,7 +1452,7 @@
       "branches": 2,
       "open_prs": 0,
       "latest_release_tag": null,
-      "size_mb": "369 KB"
+      "size_mb": "370 KB"
     },
     {
       "name": "cfn-nested-aws-api-gateway-resource",
@@ -1617,7 +1617,7 @@
       "branches": 7,
       "open_prs": 4,
       "latest_release_tag": null,
-      "size_mb": "359 KB"
+      "size_mb": "360 KB"
     },
     {
       "name": "cfn-nested-aws-api-gateway-method",
@@ -1632,7 +1632,7 @@
       "branches": 2,
       "open_prs": 0,
       "latest_release_tag": null,
-      "size_mb": "356 KB"
+      "size_mb": "359 KB"
     },
     {
       "name": "cfn-nested-aws-api-gateway-deployment-stage",
