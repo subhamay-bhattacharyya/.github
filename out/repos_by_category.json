@@ -1380,21 +1380,6 @@
       "size_mb": "428 KB"
     },
     {
-      "name": "cfn-nested-aws-ssm-parameter",
-      "html_url": "https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-ssm-parameter",
-      "description": "\ud83c\udfd7\ufe0f Reusable CloudFormation nested stack template for creating and managing AWS Systems Manager (SSM) Parameter Store parameters, with support for standard and secure string types and configurable parameter tiers, KMS keys, and tags.",
-      "status": "In Progress",
-      "cloud_service_provider": "AWS",
-      "maturity": "alpha",
-      "notes": "Release pending",
-      "last_updated": "<br><sub><img alt=\"2026-12-07\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--12--07-22c55e?style=flat\" title=\"2026-12-07\" /></sub>",
-      "open_issues": 1,
-      "branches": 2,
-      "open_prs": 0,
-      "latest_release_tag": null,
-      "size_mb": "359 KB"
-    },
-    {
       "name": "cfn-nested-aws-s3-bucket",
       "html_url": "https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-s3-bucket",
       "description": "\ud83c\udfd7\ufe0f AWS CloudFormation nested stack template for provisioning production-grade S3 buckets with configurable encryption, versioning, lifecycle policies, access logging, and comprehensive tagging support.",
@@ -1768,6 +1753,21 @@
       "open_prs": 2,
       "latest_release_tag": null,
       "size_mb": "410 KB"
+    },
+    {
+      "name": "cfn-nested-aws-ssm-parameter",
+      "html_url": "https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-ssm-parameter",
+      "description": "\u2705 Reusable CloudFormation nested stack template for creating and managing AWS Systems Manager (SSM) Parameter Store parameters, with support for standard and secure string types and configurable parameter tiers, KMS keys, and tags.",
+      "status": "Complete",
+      "cloud_service_provider": "AWS",
+      "maturity": "production",
+      "notes": "None",
+      "last_updated": "<br><sub><img alt=\"2026-12-07\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--12--07-22c55e?style=flat\" title=\"2026-12-07\" /></sub>",
+      "open_issues": 0,
+      "branches": 1,
+      "open_prs": 0,
+      "latest_release_tag": "Rel",
+      "size_mb": "375 KB"
     }
   ],
   "GCP / Snowflake / Databricks (Terraform)": [
