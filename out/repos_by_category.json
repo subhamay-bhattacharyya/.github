@@ -1598,9 +1598,9 @@
       "maturity": "experimental",
       "notes": "None",
       "last_updated": "<br><sub><img alt=\"2026-12-07\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--12--07-22c55e?style=flat\" title=\"2026-12-07\" /></sub>",
-      "open_issues": 1,
+      "open_issues": 2,
       "branches": 2,
-      "open_prs": 0,
+      "open_prs": 1,
       "latest_release_tag": null,
       "size_mb": "432 KB"
     },
@@ -1767,7 +1767,7 @@
       "branches": 1,
       "open_prs": 0,
       "latest_release_tag": "Rel",
-      "size_mb": "367 KB"
+      "size_mb": "383 KB"
     }
   ],
   "GCP / Snowflake / Databricks (Terraform)": [
