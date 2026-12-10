@@ -1211,8 +1211,8 @@
       "open_issues": 0,
       "branches": 1,
       "open_prs": 0,
-      "latest_release_tag": "v1.3.0",
-      "size_mb": "553 KB"
+      "latest_release_tag": "Rel",
+      "size_mb": "620 KB"
     },
     {
       "name": "cfn-nested-aws-iam-roles-policies",
@@ -1388,9 +1388,9 @@
       "maturity": "beta",
       "notes": "None",
       "last_updated": "<br><sub><img alt=\"2026-10-07\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--10--07-f97316?style=flat\" title=\"2026-10-07\" /></sub>",
-      "open_issues": 3,
-      "branches": 4,
-      "open_prs": 2,
+      "open_issues": 1,
+      "branches": 2,
+      "open_prs": 0,
       "latest_release_tag": null,
       "size_mb": "498 KB"
     },
@@ -1707,7 +1707,7 @@
       "branches": 1,
       "open_prs": 0,
       "latest_release_tag": null,
-      "size_mb": "0 KB"
+      "size_mb": "214 KB"
     },
     {
       "name": "cfn-nested-aws-s3-bucket",
@@ -2201,7 +2201,7 @@
       "cloud_service_provider": null,
       "maturity": "beta",
       "notes": "Need to upgrade",
-      "last_updated": "<br><sub><img alt=\"2026-09-11\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--09--11-f97316?style=flat\" title=\"2026-09-11\" /></sub>",
+      "last_updated": "<br><sub><img alt=\"2026-09-11\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--09--11-ef4444?style=flat\" title=\"2026-09-11\" /></sub>",
       "open_issues": 5,
       "branches": 6,
       "open_prs": 4,
