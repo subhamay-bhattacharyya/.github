@@ -1208,9 +1208,9 @@
       "maturity": "alpha",
       "notes": "None",
       "last_updated": "<br><sub><img alt=\"2026-10-15\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--10--15-f97316?style=flat\" title=\"2026-10-15\" /></sub>",
-      "open_issues": 2,
-      "branches": 3,
-      "open_prs": 2,
+      "open_issues": 0,
+      "branches": 1,
+      "open_prs": 0,
       "latest_release_tag": "v1.3.0",
       "size_mb": "553 KB"
     },
@@ -1693,6 +1693,21 @@
       "open_prs": 2,
       "latest_release_tag": null,
       "size_mb": "410 KB"
+    },
+    {
+      "name": "cfn-nested-aws-lambda-layer",
+      "html_url": "https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-lambda-layer",
+      "description": "\ud83c\udfd7\ufe0f CloudFormation nested stack template to create and publish versioned AWS Lambda layers, with configurable compatible runtimes and architectures, an S3 source artifact, and optional cross-account layer permissions.",
+      "status": "Initialized",
+      "cloud_service_provider": "AWS",
+      "maturity": "experimental",
+      "notes": "None",
+      "last_updated": "<br><sub><img alt=\"2026-12-10\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--12--10-22c55e?style=flat\" title=\"2026-12-10\" /></sub>",
+      "open_issues": 0,
+      "branches": 1,
+      "open_prs": 0,
+      "latest_release_tag": null,
+      "size_mb": "0 KB"
     },
     {
       "name": "cfn-nested-aws-s3-bucket",
@@ -2458,7 +2473,7 @@
       "cloud_service_provider": null,
       "maturity": "experimental",
       "notes": "Not Available",
-      "last_updated": "<br><sub><img alt=\"2026-09-11\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--09--11-f97316?style=flat\" title=\"2026-09-11\" /></sub>",
+      "last_updated": "<br><sub><img alt=\"2026-09-11\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--09--11-ef4444?style=flat\" title=\"2026-09-11\" /></sub>",
       "open_issues": 4,
       "branches": 6,
       "open_prs": 4,
