@@ -1227,7 +1227,7 @@
       "branches": 1,
       "open_prs": 0,
       "latest_release_tag": "Rel",
-      "size_mb": "578 KB"
+      "size_mb": "579 KB"
     },
     {
       "name": "cfn-nested-aws-ec2-instance",
