@@ -1224,10 +1224,10 @@
       "notes": "None",
       "last_updated": "<br><sub><img alt=\"2026-12-11\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--12--11-22c55e?style=flat\" title=\"2026-12-11\" /></sub>",
       "open_issues": 0,
-      "branches": 2,
+      "branches": 1,
       "open_prs": 0,
-      "latest_release_tag": null,
-      "size_mb": "496 KB"
+      "latest_release_tag": "Rel",
+      "size_mb": "578 KB"
     },
     {
       "name": "cfn-nested-aws-ec2-instance",
