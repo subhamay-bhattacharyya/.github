@@ -1230,21 +1230,6 @@
       "size_mb": "537 KB"
     },
     {
-      "name": "cfn-nested-aws-kinesis-data-stream",
-      "html_url": "https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-kinesis-data-stream",
-      "description": "\ud83c\udfd7\ufe0f Reusable CloudFormation template that provisions an Amazon Kinesis Data Stream for ingesting and processing real-time streaming data, with configurable shard count and retention period.",
-      "status": "In Progress",
-      "cloud_service_provider": "AWS",
-      "maturity": "alpha",
-      "notes": "None",
-      "last_updated": "<br><sub><img alt=\"2026-10-07\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--10--07-f97316?style=flat\" title=\"2026-10-07\" /></sub>",
-      "open_issues": 3,
-      "branches": 4,
-      "open_prs": 2,
-      "latest_release_tag": null,
-      "size_mb": "490 KB"
-    },
-    {
       "name": "cfn-nested-aws-cloudfront-distribution",
       "html_url": "https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-cloudfront-distribution",
       "description": "\ud83c\udfd7\ufe0f Reusable CloudFormation nested stack templates for Amazon CloudFront distributions: standalone, root, and nested component templates with 20-30+ parameters, security best practices, cost estimation, and README, usage guide and deployment examples. Follows the DynamoDB reference pattern with 5+ real-world scenarios.",
@@ -1515,21 +1500,6 @@
       "size_mb": "346 KB"
     },
     {
-      "name": "cfn-nested-aws-ses-email-identity",
-      "html_url": "https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-ses-email-identity",
-      "description": "\ud83c\udfd7\ufe0f Reusable CloudFormation nested stack templates for creating and verifying AWS Simple Email Service (SES) email identities. The templates cover verified email addresses and domains, DKIM signing, and the IAM roles and policies needed to send mail through SES, and each nested stack can be reused across accounts and environments.",
-      "status": "In Progress",
-      "cloud_service_provider": "AWS",
-      "maturity": "experimental",
-      "notes": "None",
-      "last_updated": "<br><sub><img alt=\"2026-11-24\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--11--24-eab308?style=flat\" title=\"2026-11-24\" /></sub>",
-      "open_issues": 3,
-      "branches": 4,
-      "open_prs": 2,
-      "latest_release_tag": null,
-      "size_mb": "416 KB"
-    },
-    {
       "name": "cfn-nested-aws-agentcore-runtime",
       "html_url": "https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-agentcore-runtime",
       "description": "\ud83c\udfd7\ufe0f CloudFormation templates for deploying Amazon Bedrock AgentCore Runtime to host and scale AI agents. Includes modular nested stacks for IAM roles and policies, networking, and runtime configuration, with parameterized inputs for repeatable deployments across AWS accounts and environments.",
@@ -1707,7 +1677,7 @@
       "branches": 1,
       "open_prs": 0,
       "latest_release_tag": "Rel",
-      "size_mb": "502 KB"
+      "size_mb": "513 KB"
     },
     {
       "name": "cfn-nested-aws-sns-topic",
@@ -1738,6 +1708,21 @@
       "open_prs": 0,
       "latest_release_tag": "Rel",
       "size_mb": "596 KB"
+    },
+    {
+      "name": "cfn-nested-aws-kinesis-data-stream",
+      "html_url": "https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-kinesis-data-stream",
+      "description": "\u2705 Reusable CloudFormation template that provisions an Amazon Kinesis Data Stream for ingesting and processing real-time streaming data, with configurable shard count and retention period.",
+      "status": "Complete",
+      "cloud_service_provider": "AWS",
+      "maturity": "production",
+      "notes": "_",
+      "last_updated": "<br><sub><img alt=\"2026-12-10\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--12--10-22c55e?style=flat\" title=\"2026-12-10\" /></sub>",
+      "open_issues": 2,
+      "branches": 2,
+      "open_prs": 1,
+      "latest_release_tag": null,
+      "size_mb": "490 KB"
     },
     {
       "name": "cfn-nested-aws-ecr-repository",
@@ -1783,6 +1768,21 @@
       "open_prs": 0,
       "latest_release_tag": "Rel",
       "size_mb": "383 KB"
+    },
+    {
+      "name": "cfn-nested-aws-ses-email-identity",
+      "html_url": "https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-ses-email-identity",
+      "description": "\u2705 Reusable CloudFormation nested stack templates for creating and verifying AWS Simple Email Service (SES) email identities. The templates cover verified email addresses and domains, DKIM signing, and the IAM roles and policies needed to send mail through SES, and each nested stack can be reused across accounts and environments.",
+      "status": "Complete",
+      "cloud_service_provider": "AWS",
+      "maturity": "production",
+      "notes": "_",
+      "last_updated": "<br><sub><img alt=\"2026-12-10\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--12--10-22c55e?style=flat\" title=\"2026-12-10\" /></sub>",
+      "open_issues": 0,
+      "branches": 1,
+      "open_prs": 0,
+      "latest_release_tag": "Rel",
+      "size_mb": "416 KB"
     }
   ],
   "GCP / Snowflake / Databricks (Terraform)": [
