@@ -1230,21 +1230,6 @@
       "size_mb": "579 KB"
     },
     {
-      "name": "cfn-nested-aws-ec2-instance",
-      "html_url": "https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-ec2-instance",
-      "description": "\ud83c\udfd7\ufe0f CloudFormation nested stack template that provisions an EC2 instance with an IAM instance profile and user data bootstrap script. Built as a reusable component for the nested-template library.",
-      "status": "In Progress",
-      "cloud_service_provider": "AWS",
-      "maturity": "alpha",
-      "notes": "None",
-      "last_updated": "<br><sub><img alt=\"2026-10-19\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--10--19-f97316?style=flat\" title=\"2026-10-19\" /></sub>",
-      "open_issues": 6,
-      "branches": 7,
-      "open_prs": 5,
-      "latest_release_tag": null,
-      "size_mb": "427 KB"
-    },
-    {
       "name": "cfn-aws-nested-acm-dns",
       "html_url": "https://github.com/subhamay-bhattacharyya-cfn/cfn-aws-nested-acm-dns",
       "description": "\ud83c\udfd7\ufe0f \ud83d\udccc CloudFormation template for AWS nested stacks that provisions a DNS-validated ACM certificate and a Route 53 record for a domain, with parameters for hosted zone, domain, SANs, and record target.",
@@ -1708,6 +1693,21 @@
       "open_prs": 0,
       "latest_release_tag": "Rel",
       "size_mb": "532 KB"
+    },
+    {
+      "name": "cfn-nested-aws-ec2-instance",
+      "html_url": "https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-ec2-instance",
+      "description": "\u2705 CloudFormation nested stack template that provisions an EC2 instance with an IAM instance profile and user data bootstrap script. Built as a reusable component for the nested-template library.",
+      "status": "Complete",
+      "cloud_service_provider": "AWS",
+      "maturity": "production",
+      "notes": "_",
+      "last_updated": "<br><sub><img alt=\"2026-12-11\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--12--11-22c55e?style=flat\" title=\"2026-12-11\" /></sub>",
+      "open_issues": 1,
+      "branches": 1,
+      "open_prs": 0,
+      "latest_release_tag": "Rel",
+      "size_mb": "427 KB"
     },
     {
       "name": "cfn-nested-aws-ec2-security-group",
