@@ -226,7 +226,7 @@ To design and operate **cloud platforms that are secure, automated, observable, 
 {% else -%}
 {% set release_badge_display = '<span style="color:#6b7280; font-size:11px;"></span>' -%}
 {% endif -%}
-| {% if prs > 0 %}🚩 {% endif %}<a href="{{ repo.html_url | repo_url }}"></a><img src="{{ name_badge }}" alt="{{ serial_name }}" height="40"></a>&nbsp;<img src="{{ status_badge }}" alt="{{ status_text }}">&nbsp;![Release Tag]({{ release_tag_badge }})&nbsp;![Release Date]({{ release_date_badge }})<br>[![Issues]({{ issues_badge }})]({{ repo_base }}/issues)&nbsp;[![Pull requests]({{ prs_badge }})]({{ repo_base }}/pulls)&nbsp;[![Size]({{ size_badge }})]({{ repo_base }})&nbsp;![Branches]({{ branches_badge }})<br><hr><br>{{ (repo.description or '—') | plain_text }}{% if clean_note %} <br><sub>📝 {{ clean_note }}</sub>{% endif %}<br>|
+| {% if prs > 0 %}🚩 {% endif %}<a href="{{ repo.html_url | repo_url }}"></a><img src="{{ name_badge }}" alt="{{ serial_name }}" height="40"></a>&nbsp;<img src="{{ status_badge }}" alt="{{ status_text }}">&nbsp;![Release Tag]({{ release_tag_badge }})&nbsp;![Release Date]({{ release_date_badge }})<br>[![Issues]({{ issues_badge }})]({{ repo_base }}/issues)&nbsp;[![Pull requests]({{ prs_badge }})]({{ repo_base }}/pulls)&nbsp;[![Size]({{ size_badge }})]({{ repo_base }})&nbsp;![Branches]({{ branches_badge }})<hr>{{ (repo.description or '—') | plain_text }}<br>{% if clean_note %} <br><sub>📝 {{ clean_note }}</sub>{% endif %}<br>|
 {% endfor %}
 </details>
 
