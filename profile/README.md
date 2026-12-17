@@ -49,21 +49,21 @@ To design and operate **cloud platforms that are secure, automated, observable, 
 ## 🏆 Professional Certificates
 
 <details open>
-<summary><h3 style="display:inline;">AWS Certifications (9)</h3></summary>
+<summary><h3 style="display:inline;">AWS Certifications (10)</h3></summary>
 <table style="width:100%; border-collapse:collapse; margin:8px 0 16px 0; border:none">
   <tr>
     <td style="text-align:center; padding:10px;"><img src="../badges/aws-sa-pro.png" alt="AWS Solutions Architect Professional" width="110" " /><br /><sub>Valid till: Nov 16, 2029</sub></td>
-    <td style="text-align:center; padding:10px;"><img src="../badges/aws-gen-ai-pro.png" alt="AWS Generative AI Engineer Professional" width="110" style="filter: blur(3px);" /><br /><sub>Valid till: Dec 16, 2029<</sub></td>
+    <td style="text-align:center; padding:10px;"><img src="../badges/aws-gen-ai-pro.png" alt="AWS Generative AI Engineer Professional" width="110" style="filter: blur(3px);" /><br /><sub>Valid till: Dec 16, 2029 </sub></td>
     <td style="text-align:center; padding:10px;"><img src="../badges/aws-devops-pro.png" alt="AWS Certified DevOps Professional" width="110" style="filter: blur(3px);" /><br /><sub>Preparing</sub></td>
     <td style="text-align:center; padding:10px;"><img src="../badges/aws-certified-security-specialty.png" alt="AWS Certified Security Specialty" width="110" /><br /><sub>Valid till: Jul 25, 2029</sub></td>
-    <td style="text-align:center; padding:10px;"><img src="../badges/aws-certified-developer-associate.png" alt="AWS Certified Developer Associate" width="110" /><br /><sub>Valid till: Aug 16, 2028</sub></td>
+    <td style="text-align:center; padding:10px;">&nbsp;</td>
   </tr>
   <tr>
     <td style="text-align:center; padding:10px;"><img src="../badges/aws-certified-data-engineer-associate.png" alt="AWS Certified Data Engineer Associate" width="110" /><br /><sub>Valid till: Dec 16, 2029</sub></td>
     <td style="text-align:center; padding:10px;"><img src="../badges/aws-certified-cloudops-engineer-associate.png" alt="AWS Certified CloudOps Engineer Associate" width="110" /><br /><sub>Valid till: Apr 18, 2029</sub></td>
     <td style="text-align:center; padding:10px;"><img src="../badges/aws-certified-solutions-architect-associate.png" alt="AWS Certified Solutions Architect Associate" width="110" /><br /><sub>Valid till: Nov 16, 2029</sub></td>
     <td style="text-align:center; padding:10px;"><img src="../badges/aws-ml-eng-associate.png" alt="AWS Machine Learning Engineer Associate" width="110" style="filter: blur(3px);" /><br /><sub>Preparing</sub></td>
-    <td style="text-align:center; padding:10px;">&nbsp;</td>
+    <td style="text-align:center; padding:10px;"><img src="../badges/aws-certified-developer-associate.png" alt="AWS Certified Developer Associate" width="110" /><br /><sub>Valid till: Aug 16, 2028</sub></td>
   </tr>
   <tr>
     <td style="text-align:center; padding:10px;"><img src="../badges/aws-certified-ai-business-strategist.png" alt="AWS Certified AI Business Strategist" width="110" /><br /><sub>Valid till: Dec 10, 2029</sub></td>
@@ -495,5 +495,5 @@ To design and operate **cloud platforms that are secure, automated, observable, 
 Visit my **<a href="https://subhamay-bhattacharyya.github.io/.github" target="_blank" rel="noopener noreferrer">blog</a>** for articles on AWS architecture, Terraform, GitHub Actions, IAM, and cloud observability.
 ---
 
-*Last generated: 2026-12-17 10:04:38 EST*  
+*Last generated: 2026-12-17 10:38:10 EST*  
 *Total repositories: 210*
