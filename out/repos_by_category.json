@@ -1512,7 +1512,22 @@
       "branches": 2,
       "open_prs": 0,
       "latest_release_tag": null,
-      "size_mb": "34 KB"
+      "size_mb": "38 KB"
+    },
+    {
+      "name": "cfn-nested-aws-api-gateway-http-api-integration",
+      "html_url": "https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-api-gateway-http-api-integration",
+      "description": "\ud83c\udfd7\ufe0f CloudFormation nested stack template that connects an AWS API Gateway HTTP API to an AWS Lambda function. Creates the AWS_PROXY integration, routes such as GET /hello, and the Lambda invoke permission, taking the API ID and function ARN as parameters from a root stack. Designed to be called from a parent stack. Can be redeployed independently.",
+      "status": "Initialized",
+      "cloud_service_provider": "AWS",
+      "maturity": "experimental",
+      "notes": "None",
+      "last_updated": "<br><sub><img alt=\"2026-12-18\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--12--18-22c55e?style=flat\" title=\"2026-12-18\" /></sub>",
+      "open_issues": 0,
+      "branches": 1,
+      "open_prs": 0,
+      "latest_release_tag": null,
+      "size_mb": "0 KB"
     },
     {
       "name": "cloudformation-template",
