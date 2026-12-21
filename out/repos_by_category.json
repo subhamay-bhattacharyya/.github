@@ -1212,7 +1212,7 @@
       "branches": 7,
       "open_prs": 5,
       "latest_release_tag": null,
-      "size_mb": "587 KB"
+      "size_mb": "716 KB"
     },
     {
       "name": "cfn-nested-aws-cloudfront-distribution",
@@ -1242,7 +1242,7 @@
       "branches": 7,
       "open_prs": 5,
       "latest_release_tag": null,
-      "size_mb": "556 KB"
+      "size_mb": "878 KB"
     },
     {
       "name": "cfn-nested-aws-api-gateway-http-api-integration",
@@ -1272,7 +1272,7 @@
       "branches": 8,
       "open_prs": 6,
       "latest_release_tag": null,
-      "size_mb": "464 KB"
+      "size_mb": "532 KB"
     },
     {
       "name": "cfn-custom-resource-lambda",
@@ -1287,7 +1287,7 @@
       "branches": 8,
       "open_prs": 6,
       "latest_release_tag": null,
-      "size_mb": "420 KB"
+      "size_mb": "489 KB"
     },
     {
       "name": "cfn-nested-aws-glue-catalog",
@@ -1302,7 +1302,7 @@
       "branches": 7,
       "open_prs": 6,
       "latest_release_tag": null,
-      "size_mb": "410 KB"
+      "size_mb": "480 KB"
     },
     {
       "name": "cfn-nested-aws-glue-database",
@@ -1317,7 +1317,7 @@
       "branches": 7,
       "open_prs": 6,
       "latest_release_tag": null,
-      "size_mb": "410 KB"
+      "size_mb": "480 KB"
     },
     {
       "name": "cfn-nested-aws-glue-crawler",
@@ -1332,7 +1332,7 @@
       "branches": 6,
       "open_prs": 5,
       "latest_release_tag": null,
-      "size_mb": "543 KB"
+      "size_mb": "671 KB"
     },
     {
       "name": "cfn-nested-aws-glue-etl-job",
@@ -1347,7 +1347,7 @@
       "branches": 7,
       "open_prs": 6,
       "latest_release_tag": null,
-      "size_mb": "410 KB"
+      "size_mb": "480 KB"
     },
     {
       "name": "cfn-nested-aws-rds-cluster",
@@ -1362,7 +1362,7 @@
       "branches": 8,
       "open_prs": 6,
       "latest_release_tag": null,
-      "size_mb": "419 KB"
+      "size_mb": "488 KB"
     },
     {
       "name": "cfn-nested-aws-target-group",
@@ -1377,7 +1377,7 @@
       "branches": 8,
       "open_prs": 6,
       "latest_release_tag": null,
-      "size_mb": "434 KB"
+      "size_mb": "502 KB"
     },
     {
       "name": "cfn-nested-aws-load-balancer",
@@ -1392,7 +1392,7 @@
       "branches": 8,
       "open_prs": 6,
       "latest_release_tag": null,
-      "size_mb": "357 KB"
+      "size_mb": "427 KB"
     },
     {
       "name": "cfn-nested-aws-api-gateway-method",
@@ -1407,7 +1407,7 @@
       "branches": 7,
       "open_prs": 5,
       "latest_release_tag": null,
-      "size_mb": "557 KB"
+      "size_mb": "686 KB"
     },
     {
       "name": "cfn-nested-aws-agentcore-runtime",
@@ -1422,7 +1422,7 @@
       "branches": 7,
       "open_prs": 5,
       "latest_release_tag": null,
-      "size_mb": "482 KB"
+      "size_mb": "611 KB"
     },
     {
       "name": "cfn-nested-aws-agentcore-gateway",
@@ -1437,7 +1437,7 @@
       "branches": 6,
       "open_prs": 5,
       "latest_release_tag": null,
-      "size_mb": "477 KB"
+      "size_mb": "605 KB"
     },
     {
       "name": "cfn-nested-aws-agentcore-memory",
@@ -1452,7 +1452,7 @@
       "branches": 6,
       "open_prs": 5,
       "latest_release_tag": null,
-      "size_mb": "477 KB"
+      "size_mb": "606 KB"
     },
     {
       "name": "cfn-nested-aws-agentcore-identity",
@@ -1467,7 +1467,7 @@
       "branches": 6,
       "open_prs": 5,
       "latest_release_tag": null,
-      "size_mb": "477 KB"
+      "size_mb": "605 KB"
     },
     {
       "name": "cfn-nested-aws-agentcore-policy",
@@ -1482,7 +1482,7 @@
       "branches": 6,
       "open_prs": 5,
       "latest_release_tag": null,
-      "size_mb": "477 KB"
+      "size_mb": "606 KB"
     },
     {
       "name": "cfn-nested-aws-agentcore-browser",
@@ -1497,7 +1497,7 @@
       "branches": 6,
       "open_prs": 5,
       "latest_release_tag": null,
-      "size_mb": "477 KB"
+      "size_mb": "605 KB"
     },
     {
       "name": "cfn-nested-aws-lambda-layer",
@@ -1512,7 +1512,7 @@
       "branches": 6,
       "open_prs": 5,
       "latest_release_tag": null,
-      "size_mb": "339 KB"
+      "size_mb": "526 KB"
     },
     {
       "name": "cfn-nested-aws-api-gateway-http-api",
@@ -2206,7 +2206,7 @@
       "branches": 6,
       "open_prs": 5,
       "latest_release_tag": "v1.0.0",
-      "size_mb": "1.10 MB"
+      "size_mb": "1.16 MB"
     },
     {
       "name": "tf-lint-action",
@@ -2221,7 +2221,7 @@
       "branches": 6,
       "open_prs": 5,
       "latest_release_tag": "v1.1.0",
-      "size_mb": "1.18 MB"
+      "size_mb": "1.25 MB"
     },
     {
       "name": "tf-plan-action",
@@ -2236,7 +2236,7 @@
       "branches": 6,
       "open_prs": 5,
       "latest_release_tag": "v1.7.0",
-      "size_mb": "761 KB"
+      "size_mb": "830 KB"
     },
     {
       "name": "tf-apply-action",
@@ -2251,7 +2251,7 @@
       "branches": 7,
       "open_prs": 5,
       "latest_release_tag": "v1.3.0",
-      "size_mb": "545 KB"
+      "size_mb": "613 KB"
     },
     {
       "name": "lambda-build-deploy-reusable-wf",
@@ -2266,7 +2266,7 @@
       "branches": 6,
       "open_prs": 5,
       "latest_release_tag": "v1.0.0",
-      "size_mb": "306 KB"
+      "size_mb": "439 KB"
     }
   ],
   "GitHub Reusable Action / Workflow( Experimental )": [
@@ -2328,7 +2328,7 @@
       "branches": 6,
       "open_prs": 5,
       "latest_release_tag": "v1.0.1",
-      "size_mb": "500 KB"
+      "size_mb": "568 KB"
     },
     {
       "name": "tf-validate-action",
@@ -2343,7 +2343,7 @@
       "branches": 6,
       "open_prs": 5,
       "latest_release_tag": "v1.1.0",
-      "size_mb": "882 KB"
+      "size_mb": "950 KB"
     },
     {
       "name": "tf-destroy-action",
@@ -2358,7 +2358,7 @@
       "branches": 7,
       "open_prs": 5,
       "latest_release_tag": "v1.1.0",
-      "size_mb": "402 KB"
+      "size_mb": "471 KB"
     },
     {
       "name": "infracost-action",
@@ -2373,7 +2373,7 @@
       "branches": 8,
       "open_prs": 7,
       "latest_release_tag": "v1.0.2",
-      "size_mb": "491 KB"
+      "size_mb": "558 KB"
     },
     {
       "name": "terraform-apply-wf",
@@ -2388,7 +2388,7 @@
       "branches": 7,
       "open_prs": 5,
       "latest_release_tag": null,
-      "size_mb": "678 KB"
+      "size_mb": "747 KB"
     },
     {
       "name": "tf-destroy-wf",
@@ -2403,7 +2403,7 @@
       "branches": 6,
       "open_prs": 5,
       "latest_release_tag": "v1.1.0",
-      "size_mb": "634 KB"
+      "size_mb": "703 KB"
     },
     {
       "name": "tf-drift-detection-wf",
@@ -2433,7 +2433,7 @@
       "branches": 6,
       "open_prs": 5,
       "latest_release_tag": "v1.0.1",
-      "size_mb": "763 KB"
+      "size_mb": "832 KB"
     },
     {
       "name": "tf-ci-reusable-wf",
@@ -2448,7 +2448,7 @@
       "branches": 6,
       "open_prs": 5,
       "latest_release_tag": "v1.3.0",
-      "size_mb": "609 KB"
+      "size_mb": "677 KB"
     },
     {
       "name": "tf-release-wf",
@@ -2463,7 +2463,7 @@
       "branches": 6,
       "open_prs": 5,
       "latest_release_tag": null,
-      "size_mb": "522 KB"
+      "size_mb": "591 KB"
     },
     {
       "name": "cfn-yor-action",
@@ -2508,7 +2508,7 @@
       "branches": 7,
       "open_prs": 5,
       "latest_release_tag": "v1.0.0",
-      "size_mb": "701 KB"
+      "size_mb": "768 KB"
     },
     {
       "name": "tf-deploy-multi-reusable-wf",
@@ -2523,7 +2523,7 @@
       "branches": 7,
       "open_prs": 5,
       "latest_release_tag": "v1.1.1",
-      "size_mb": "1.16 MB"
+      "size_mb": "1.22 MB"
     },
     {
       "name": "run-ansible-playbook-wf",
@@ -2538,7 +2538,7 @@
       "branches": 7,
       "open_prs": 5,
       "latest_release_tag": "v1.0.0",
-      "size_mb": "648 KB"
+      "size_mb": "717 KB"
     },
     {
       "name": "multicloud-snowflake-stages-wf",
@@ -2553,7 +2553,7 @@
       "branches": 7,
       "open_prs": 5,
       "latest_release_tag": null,
-      "size_mb": "945 KB"
+      "size_mb": "1012 KB"
     },
     {
       "name": "checkov-custom-policies",
@@ -2568,7 +2568,7 @@
       "branches": 7,
       "open_prs": 5,
       "latest_release_tag": null,
-      "size_mb": "1017 KB"
+      "size_mb": "1.06 MB"
     },
     {
       "name": "terraform-checkov-scan-detector",
@@ -2583,7 +2583,7 @@
       "branches": 7,
       "open_prs": 5,
       "latest_release_tag": "v1.0.0",
-      "size_mb": "804 KB"
+      "size_mb": "873 KB"
     },
     {
       "name": "gcp-project-onboarding",
@@ -2598,7 +2598,7 @@
       "branches": 7,
       "open_prs": 5,
       "latest_release_tag": null,
-      "size_mb": "350 KB"
+      "size_mb": "419 KB"
     },
     {
       "name": "aws-project-onboarding",
@@ -2613,7 +2613,7 @@
       "branches": 6,
       "open_prs": 5,
       "latest_release_tag": "v1.1.0",
-      "size_mb": "800 KB"
+      "size_mb": "868 KB"
     },
     {
       "name": "ecr-build-push-reusable-wf",
@@ -2628,7 +2628,7 @@
       "branches": 7,
       "open_prs": 5,
       "latest_release_tag": null,
-      "size_mb": "424 KB"
+      "size_mb": "553 KB"
     }
   ],
   "GitHub Reusable Action / Workflow( Stable )": [
@@ -2645,7 +2645,7 @@
       "branches": 7,
       "open_prs": 5,
       "latest_release_tag": "v1.1.2",
-      "size_mb": "606 KB"
+      "size_mb": "675 KB"
     },
     {
       "name": "create-branch-action",
@@ -2660,7 +2660,7 @@
       "branches": 6,
       "open_prs": 5,
       "latest_release_tag": "v1.2.0",
-      "size_mb": "459 KB"
+      "size_mb": "529 KB"
     },
     {
       "name": "setup-aws-environments-wf",
@@ -2675,7 +2675,7 @@
       "branches": 6,
       "open_prs": 5,
       "latest_release_tag": "v1.6.1",
-      "size_mb": "379 KB"
+      "size_mb": "508 KB"
     },
     {
       "name": "check-environments-action",
@@ -2705,7 +2705,7 @@
       "branches": 6,
       "open_prs": 5,
       "latest_release_tag": "v1.0.0",
-      "size_mb": "708 KB"
+      "size_mb": "776 KB"
     },
     {
       "name": "slack-notification-wf",
@@ -2720,7 +2720,7 @@
       "branches": 6,
       "open_prs": 5,
       "latest_release_tag": "v1.0.1",
-      "size_mb": "660 KB"
+      "size_mb": "727 KB"
     },
     {
       "name": "cfn-lint-action",
@@ -2735,7 +2735,7 @@
       "branches": 6,
       "open_prs": 5,
       "latest_release_tag": "v1.1.0",
-      "size_mb": "842 KB"
+      "size_mb": "910 KB"
     },
     {
       "name": "cfn-validate-action",
@@ -2750,7 +2750,7 @@
       "branches": 6,
       "open_prs": 5,
       "latest_release_tag": "v1.0.0",
-      "size_mb": "701 KB"
+      "size_mb": "770 KB"
     },
     {
       "name": "cfn-deploy-action",
@@ -2765,7 +2765,7 @@
       "branches": 7,
       "open_prs": 6,
       "latest_release_tag": "v1.1.0",
-      "size_mb": "379 KB"
+      "size_mb": "449 KB"
     },
     {
       "name": "cfn-deploy-wf",
@@ -2780,7 +2780,7 @@
       "branches": 8,
       "open_prs": 7,
       "latest_release_tag": "v1.4.0",
-      "size_mb": "576 KB"
+      "size_mb": "646 KB"
     },
     {
       "name": "cfn-delete-action",
@@ -2795,7 +2795,7 @@
       "branches": 6,
       "open_prs": 5,
       "latest_release_tag": "v1.0.0",
-      "size_mb": "354 KB"
+      "size_mb": "423 KB"
     },
     {
       "name": "cfn-delete-wf",
@@ -2810,7 +2810,7 @@
       "branches": 7,
       "open_prs": 6,
       "latest_release_tag": "v1.0.0",
-      "size_mb": "359 KB"
+      "size_mb": "428 KB"
     },
     {
       "name": "cfn-ci-build-reusable-wf",
@@ -2825,7 +2825,7 @@
       "branches": 6,
       "open_prs": 5,
       "latest_release_tag": "v1.0.0",
-      "size_mb": "296 KB"
+      "size_mb": "365 KB"
     }
   ],
   "Google Cloud Platform - Terraform": [
