@@ -1238,9 +1238,9 @@
       "maturity": "alpha",
       "notes": "None",
       "last_updated": "<br><sub><img alt=\"2026-12-03\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--12--03-eab308?style=flat\" title=\"2026-12-03\" /></sub>",
-      "open_issues": 6,
-      "branches": 7,
-      "open_prs": 5,
+      "open_issues": 2,
+      "branches": 3,
+      "open_prs": 1,
       "latest_release_tag": null,
       "size_mb": "878 KB"
     },
@@ -1397,17 +1397,17 @@
     {
       "name": "cfn-nested-aws-api-gateway-method",
       "html_url": "https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-api-gateway-method",
-      "description": "\ud83c\udfd7\ufe0f Nested stack template for one API Gateway method wired to an AWS Lambda function through AWS_PROXY integration. It supports configurable HTTP verb, optional Cognito or custom authorizer, and a Lambda invoke permission scoped to this method\u2019s path, so each route is secured independently. Pass in the RestApi ID, resource ID, and function ARN.",
+      "description": "\u2705 Nested stack template for one API Gateway method wired to an AWS Lambda function through AWS_PROXY integration. It supports configurable HTTP verb, optional Cognito or custom authorizer, and a Lambda invoke permission scoped to this method\u2019s path, so each route is secured independently. Pass in the RestApi ID, resource ID, and function ARN.",
       "status": "Initialized",
       "cloud_service_provider": "AWS",
       "maturity": "experimental",
       "notes": "None",
-      "last_updated": "<br><sub><img alt=\"2026-12-03\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--12--03-eab308?style=flat\" title=\"2026-12-03\" /></sub>",
-      "open_issues": 1,
-      "branches": 2,
+      "last_updated": "<br><sub><img alt=\"2026-12-22\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--12--22-22c55e?style=flat\" title=\"2026-12-22\" /></sub>",
+      "open_issues": 0,
+      "branches": 1,
       "open_prs": 0,
-      "latest_release_tag": null,
-      "size_mb": "686 KB"
+      "latest_release_tag": "Rel",
+      "size_mb": "899 KB"
     },
     {
       "name": "cfn-nested-aws-agentcore-runtime",
