@@ -1232,17 +1232,17 @@
     {
       "name": "cfn-nested-aws-api-gateway-deployment-stage",
       "html_url": "https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-api-gateway-deployment-stage",
-      "description": "\ud83c\udfd7\ufe0f Nested stack template that creates an API Gateway deployment and a named stage for a REST API. It configures access logging to a CloudWatch Log Group, per-method throttling limits, X-Ray tracing, and CloudWatch metrics, so each environment such as dev or prod can be tuned without changing route definitions. Pass in the RestApi ID.",
+      "description": "\u2705 Nested stack template that creates an API Gateway deployment and a named stage for a REST API. It configures access logging to a CloudWatch Log Group, per-method throttling limits, X-Ray tracing, and CloudWatch metrics, so each environment such as dev or prod can be tuned without changing route definitions. Pass in the RestApi ID.",
       "status": "In Progress",
       "cloud_service_provider": "AWS",
       "maturity": "alpha",
       "notes": "None",
-      "last_updated": "<br><sub><img alt=\"2026-12-03\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--12--03-eab308?style=flat\" title=\"2026-12-03\" /></sub>",
-      "open_issues": 2,
-      "branches": 3,
-      "open_prs": 1,
+      "last_updated": "<br><sub><img alt=\"2026-12-22\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--12--22-22c55e?style=flat\" title=\"2026-12-22\" /></sub>",
+      "open_issues": 1,
+      "branches": 2,
+      "open_prs": 0,
       "latest_release_tag": null,
-      "size_mb": "878 KB"
+      "size_mb": "1018 KB"
     },
     {
       "name": "cfn-nested-aws-api-gateway-http-api-integration",
@@ -1407,7 +1407,7 @@
       "branches": 1,
       "open_prs": 0,
       "latest_release_tag": "Rel",
-      "size_mb": "899 KB"
+      "size_mb": "904 KB"
     },
     {
       "name": "cfn-nested-aws-agentcore-runtime",
