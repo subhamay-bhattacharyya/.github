@@ -103,7 +103,7 @@
       "branches": 2,
       "open_prs": 0,
       "latest_release_tag": null,
-      "size_mb": "94 KB"
+      "size_mb": "109 KB"
     },
     {
       "name": "aws-serverless-coffee-inventory",
@@ -1242,7 +1242,7 @@
       "branches": 1,
       "open_prs": 0,
       "latest_release_tag": "Rel",
-      "size_mb": "1018 KB"
+      "size_mb": "1023 KB"
     },
     {
       "name": "cfn-nested-aws-api-gateway-http-api-integration",
