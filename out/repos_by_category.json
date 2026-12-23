@@ -1557,7 +1557,7 @@
       "branches": 2,
       "open_prs": 0,
       "latest_release_tag": null,
-      "size_mb": "25 KB"
+      "size_mb": "27 KB"
     },
     {
       "name": "cfn-nested-aws-cognito-user-pool",
@@ -1572,7 +1572,7 @@
       "branches": 2,
       "open_prs": 0,
       "latest_release_tag": null,
-      "size_mb": "0 KB"
+      "size_mb": "27 KB"
     },
     {
       "name": "cloudformation-template",
