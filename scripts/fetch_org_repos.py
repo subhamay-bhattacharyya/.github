@@ -352,7 +352,8 @@ def main() -> None:
                 custom_tags = ""
                 if custom_props.get("Tags","").find("|") > 0:
                     tags = custom_props.get("Tags","").split("|")
-                    custom_tags = f'<br>🔹{platform_dict.get(tags[0],"")} 🔹 {course_dict.get(tags[1],"")} 🔹 {projects_dict.get(tags[1],"").get(tags[2],"")}'
+                    # custom_tags = f'<br>🔹{platform_dict.get(tags[0],"")} 🔹 {course_dict.get(tags[1],"")} 🔹 {projects_dict.get(tags[1],"").get(tags[2],"")}'
+                    custom_tags = f'<br>🔹 {projects_dict.get(tags[1],"").get(tags[2],"")}'
                 
                 # Convert updated_at to relative time with color
                 updated_at = repo.get("updated_at")
