@@ -205,17 +205,25 @@ To design and operate **cloud platforms that are secure, automated, observable, 
 {% set branches_badge = 'https://img.shields.io/badge/branches-' ~ branches ~ '-' ~ badge_color ~ '?style=flat-square' -%}
 {% set s = (repo.status or 'unknown') | lower -%}
 {% if s in ['complete'] -%}
-{% set status_color = 'brightgreen' -%}
+{% set status_color = '2E7D32' -%}
 {% elif s in ['in progress'] -%}
-{% set status_color = 'yellow' -%}
-{% elif s in ['initialized', 'initiated', 'not started'] -%}
-{% set status_color = 'lightgrey' -%}
+{% set status_color = '1976D2' -%}
+{% elif s in ['initialized'] -%}
+{% set status_color = '00838F' -%}
+{% elif s in ['not started'] -%}
+{% set status_color = '9E9E9E' -%}
 {% elif s in ['blocked'] -%}
-{% set status_color = 'red' -%}
-{% elif s in ['cicd pending'] -%}
-{% set status_color = 'orange' -%}
+{% set status_color = 'EF6C00' -%}
+{% elif s in ['broken'] -%}
+{% set status_color = 'B71C1C' -%}
+{% elif s in ['marked for deletion'] -%}
+{% set status_color = '616161' -%}
+{% elif s in ['release pending'] -%}
+{% set status_color = 'FBC02D' -%}
+{% elif s in ['upgrading'] -%}
+{% set status_color = '6A1B9A' -%}
 {% else -%}
-{% set status_color = 'blue' -%}
+{% set status_color = '9E9E9E' -%}
 {% endif -%}
 {% set status_text = (repo.status or 'unknown') | string | title -%}
 {% set status_badge = 'https://img.shields.io/static/v1?label=&message=' ~ (status_text | urlencode) ~ '&color=' ~ status_color ~ '&style=flat-square' -%}
