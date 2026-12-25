@@ -1833,7 +1833,7 @@
       "branches": 2,
       "open_prs": 0,
       "latest_release_tag": "Rel",
-      "size_mb": "153 KB"
+      "size_mb": "163 KB"
     },
     {
       "name": "test-build-push-ecr",
@@ -2498,7 +2498,7 @@
       "branches": 2,
       "open_prs": 0,
       "latest_release_tag": null,
-      "size_mb": "180 KB"
+      "size_mb": "189 KB"
     },
     {
       "name": "aws-event-announcement-system",
