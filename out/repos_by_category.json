@@ -1118,7 +1118,7 @@
       "branches": 2,
       "open_prs": 0,
       "latest_release_tag": null,
-      "size_mb": "25 KB"
+      "size_mb": "34 KB"
     },
     {
       "name": "cfn-nested-aws-waf-web-acl",
@@ -2111,7 +2111,7 @@
       "branches": 2,
       "open_prs": 0,
       "latest_release_tag": null,
-      "size_mb": "110 KB"
+      "size_mb": "117 KB"
     },
     {
       "name": "aws-cognito-university-portal",
