@@ -1908,7 +1908,7 @@
       "branches": 1,
       "open_prs": 0,
       "latest_release_tag": null,
-      "size_mb": "250 KB"
+      "size_mb": "270 KB"
     }
   ],
   "Uncatrgorised": [
@@ -2372,7 +2372,7 @@
       "branches": 2,
       "open_prs": 0,
       "latest_release_tag": null,
-      "size_mb": "105 KB"
+      "size_mb": "119 KB"
     },
     {
       "name": "aws-cost-waste-detection-automation",
@@ -2588,7 +2588,7 @@
       "branches": 1,
       "open_prs": 0,
       "latest_release_tag": "Rel",
-      "size_mb": "505 KB"
+      "size_mb": "515 KB"
     },
     {
       "name": "aws-todo-app-deployment",
