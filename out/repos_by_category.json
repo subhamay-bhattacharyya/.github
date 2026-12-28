@@ -80,17 +80,17 @@
     {
       "name": "aws-lambda-layer-boto3-common",
       "html_url": "https://github.com/subhamay-bhattacharyya/aws-lambda-layer-boto3-common",
-      "description": "\ud83c\udfd7\ufe0f Shared AWS Lambda layer providing boto3 helpers for S3, DynamoDB, SNS and SQS, with cached clients, retry and timeout defaults, and Decimal-aware JSON serialization. Packaged with a build script and deployed via CloudFormation, with a GitHub Actions workflow that publishes a new layer version for each environment, such as dev or prod.",
-      "status": "In Progress",
+      "description": "\u2705 Shared AWS Lambda layer providing boto3 helpers for S3, DynamoDB, SNS and SQS, with cached clients, retry and timeout defaults, and Decimal-aware JSON serialization. Packaged with a build script and deployed via CloudFormation, with a GitHub Actions workflow that publishes a new layer version for each environment, such as dev or prod.",
+      "status": "Complete",
       "cloud_service_provider": "AWS",
-      "maturity": "experimental",
+      "maturity": "beta",
       "notes": "Not Available",
       "last_updated": "<br><sub><img alt=\"2026-12-28\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--12--28-22c55e?style=flat\" title=\"2026-12-28\" /></sub>",
       "open_issues": 1,
-      "branches": 1,
+      "branches": 2,
       "open_prs": 0,
-      "latest_release_tag": null,
-      "size_mb": "42 KB"
+      "latest_release_tag": "Rel",
+      "size_mb": "17.35 MB"
     },
     {
       "name": "aws-lambda-layer-structured-logging",
