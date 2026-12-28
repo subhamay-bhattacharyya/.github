@@ -76,6 +76,38 @@
       "size_mb": "84 KB"
     }
   ],
+  "AWS Lambda Layer": [
+    {
+      "name": "aws-lambda-layer-boto3-common",
+      "html_url": "https://github.com/subhamay-bhattacharyya/aws-lambda-layer-boto3-common",
+      "description": "\ud83c\udfd7\ufe0f Shared AWS Lambda layer providing boto3 helpers for S3, DynamoDB, SNS and SQS, with cached clients, retry and timeout defaults, and Decimal-aware JSON serialization. Packaged with a build script and deployed via CloudFormation, with a GitHub Actions workflow that publishes a new layer version for each environment, such as dev or prod.",
+      "status": "In Progress",
+      "cloud_service_provider": "AWS",
+      "maturity": "experimental",
+      "notes": "Not Available",
+      "last_updated": "<br><sub><img alt=\"2026-12-27\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--12--27-22c55e?style=flat\" title=\"2026-12-27\" /></sub>",
+      "open_issues": 1,
+      "branches": 2,
+      "open_prs": 0,
+      "latest_release_tag": null,
+      "size_mb": "0 KB"
+    },
+    {
+      "name": "aws-lambda-layer-structured-logging",
+      "html_url": "https://github.com/subhamay-bhattacharyya/aws-lambda-layer-structured-logging",
+      "description": "\ud83c\udfd7\ufe0f Lambda layer for Python 3.12 that provides structured JSON logging output, with a logger factory, request and correlation ID propagation, and log levels set through environment variables. Built with a build script and deployed by CloudFormation from GitHub Actions to dev and prod, publishing a new layer version on each deploy.",
+      "status": "Initialized",
+      "cloud_service_provider": "AWS",
+      "maturity": "experimental",
+      "notes": "Not Available",
+      "last_updated": "<br><sub><img alt=\"2026-12-27\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--12--27-22c55e?style=flat\" title=\"2026-12-27\" /></sub>",
+      "open_issues": 1,
+      "branches": 2,
+      "open_prs": 0,
+      "latest_release_tag": null,
+      "size_mb": "0 KB"
+    }
+  ],
   "AWS Networking Labs": [
     {
       "name": "aws-lab01-vpc-single-public-subnet",
