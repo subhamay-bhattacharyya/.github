@@ -86,11 +86,11 @@
       "maturity": "beta",
       "notes": "Not Available",
       "last_updated": "<br><sub><img alt=\"2026-12-28\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--12--28-22c55e?style=flat\" title=\"2026-12-28\" /></sub>",
-      "open_issues": 1,
-      "branches": 2,
+      "open_issues": 0,
+      "branches": 1,
       "open_prs": 0,
       "latest_release_tag": "Rel",
-      "size_mb": "17.35 MB"
+      "size_mb": "17.36 MB"
     },
     {
       "name": "aws-lambda-layer-structured-logging",
@@ -1779,16 +1779,16 @@
       "name": "cfn-deploy-wf",
       "html_url": "https://github.com/subhamay-bhattacharyya-gha/cfn-deploy-wf",
       "description": "\u2705  A reusable GitHub Actions workflow for deploying AWS CloudFormation stacks with validation, linting, and safety checks. Standardizes IaC deployment pipelines across repositories.",
-      "status": "Upgrading",
+      "status": "Complete",
       "cloud_service_provider": null,
       "maturity": "stable",
       "notes": "repository standardized",
       "last_updated": "<br><sub><img alt=\"2026-10-04\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--10--04-f97316?style=flat\" title=\"2026-10-04\" /></sub>",
-      "open_issues": 1,
-      "branches": 2,
+      "open_issues": 0,
+      "branches": 1,
       "open_prs": 0,
-      "latest_release_tag": "v1.4.0",
-      "size_mb": "717 KB"
+      "latest_release_tag": "v1.5.0",
+      "size_mb": "722 KB"
     },
     {
       "name": "cfn-delete-action",
