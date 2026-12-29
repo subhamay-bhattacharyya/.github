@@ -820,7 +820,7 @@
       "branches": 2,
       "open_prs": 0,
       "latest_release_tag": "Rel",
-      "size_mb": "505 KB"
+      "size_mb": "509 KB"
     },
     {
       "name": "cfn-nested-aws-ecr-repository",
@@ -2076,7 +2076,7 @@
       "cloud_service_provider": "AWS",
       "maturity": "development on hold",
       "notes": "_<br>\ud83d\udd39 On-Premise Application Migration to AWS",
-      "last_updated": "<br><sub><img alt=\"2026-09-30\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--09--30-f97316?style=flat\" title=\"2026-09-30\" /></sub>",
+      "last_updated": "<br><sub><img alt=\"2026-09-30\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--09--30-ef4444?style=flat\" title=\"2026-09-30\" /></sub>",
       "open_issues": 1,
       "branches": 1,
       "open_prs": 0,
