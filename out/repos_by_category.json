@@ -90,7 +90,7 @@
       "branches": 2,
       "open_prs": 0,
       "latest_release_tag": "Rel",
-      "size_mb": "17.36 MB"
+      "size_mb": "17.39 MB"
     },
     {
       "name": "aws-lambda-layer-structured-logging",
@@ -105,7 +105,7 @@
       "branches": 2,
       "open_prs": 0,
       "latest_release_tag": null,
-      "size_mb": "25 KB"
+      "size_mb": "47 KB"
     }
   ],
   "AWS Networking Labs": [
