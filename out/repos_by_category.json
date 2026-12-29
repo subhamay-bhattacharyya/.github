@@ -1130,7 +1130,7 @@
       "cloud_service_provider": "AWS",
       "maturity": "production",
       "notes": "None",
-      "last_updated": "<br><sub><img alt=\"2026-12-25\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--12--25-22c55e?style=flat\" title=\"2026-12-25\" /></sub>",
+      "last_updated": "<br><sub><img alt=\"2026-12-29\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--12--29-22c55e?style=flat\" title=\"2026-12-29\" /></sub>",
       "open_issues": 0,
       "branches": 1,
       "open_prs": 0,
@@ -2404,7 +2404,7 @@
       "branches": 2,
       "open_prs": 0,
       "latest_release_tag": null,
-      "size_mb": "131 KB"
+      "size_mb": "149 KB"
     },
     {
       "name": "aws-cost-waste-detection-automation",
