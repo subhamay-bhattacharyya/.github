@@ -23,9 +23,9 @@
       "cloud_service_provider": "AWS",
       "maturity": "beta",
       "notes": "_<br>\ud83d\udd39 Build an image labels generator using Amazon Rekognition",
-      "last_updated": "<br><sub><img alt=\"2026-11-20\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--11--20-f97316?style=flat\" title=\"2026-11-20\" /></sub>",
-      "open_issues": 2,
-      "branches": 1,
+      "last_updated": "<br><sub><img alt=\"2026-12-30\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--12--30-22c55e?style=flat\" title=\"2026-12-30\" /></sub>",
+      "open_issues": 1,
+      "branches": 2,
       "open_prs": 0,
       "latest_release_tag": "Rel",
       "size_mb": "130 KB"
