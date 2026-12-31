@@ -634,7 +634,7 @@
       "branches": 1,
       "open_prs": 0,
       "latest_release_tag": "Rel",
-      "size_mb": "43 KB"
+      "size_mb": "45 KB"
     }
   ],
   "5 - AWS ClodFormation Nested Stack Template (In Progress)": [
@@ -666,7 +666,7 @@
       "branches": 1,
       "open_prs": 0,
       "latest_release_tag": null,
-      "size_mb": "480 KB"
+      "size_mb": "683 KB"
     },
     {
       "name": "cfn-nested-aws-glue-database",
@@ -677,11 +677,11 @@
       "maturity": "experimental",
       "notes": "None",
       "last_updated": "<br><sub><img alt=\"2026-10-07\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--10--07-f97316?style=flat\" title=\"2026-10-07\" /></sub>",
-      "open_issues": 4,
-      "branches": 4,
-      "open_prs": 3,
+      "open_issues": 1,
+      "branches": 1,
+      "open_prs": 0,
       "latest_release_tag": null,
-      "size_mb": "480 KB"
+      "size_mb": "484 KB"
     },
     {
       "name": "cfn-nested-aws-glue-crawler",
