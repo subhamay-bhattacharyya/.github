@@ -90,7 +90,7 @@
       "branches": 2,
       "open_prs": 0,
       "latest_release_tag": null,
-      "size_mb": "123 KB"
+      "size_mb": "133 KB"
     },
     {
       "name": "aws-event-announcement-system",
@@ -349,7 +349,7 @@
       "branches": 1,
       "open_prs": 0,
       "latest_release_tag": "Rel",
-      "size_mb": "589 KB"
+      "size_mb": "591 KB"
     },
     {
       "name": "cfn-nested-aws-subnets",
@@ -619,7 +619,7 @@
       "branches": 1,
       "open_prs": 0,
       "latest_release_tag": null,
-      "size_mb": "34 KB"
+      "size_mb": "36 KB"
     }
   ],
   "5 - AWS ClodFormation Nested Stack Template (In Progress)": [
