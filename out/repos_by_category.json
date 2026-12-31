@@ -696,7 +696,7 @@
       "branches": 1,
       "open_prs": 0,
       "latest_release_tag": null,
-      "size_mb": "671 KB"
+      "size_mb": "802 KB"
     },
     {
       "name": "cfn-nested-aws-glue-etl-job",
@@ -711,7 +711,7 @@
       "branches": 2,
       "open_prs": 0,
       "latest_release_tag": null,
-      "size_mb": "480 KB"
+      "size_mb": "744 KB"
     },
     {
       "name": "cfn-nested-aws-rds-cluster",
@@ -726,7 +726,7 @@
       "branches": 3,
       "open_prs": 0,
       "latest_release_tag": null,
-      "size_mb": "488 KB"
+      "size_mb": "693 KB"
     },
     {
       "name": "cfn-nested-aws-target-group",
@@ -741,7 +741,7 @@
       "branches": 2,
       "open_prs": 0,
       "latest_release_tag": null,
-      "size_mb": "502 KB"
+      "size_mb": "629 KB"
     },
     {
       "name": "cfn-nested-aws-load-balancer",
@@ -751,12 +751,12 @@
       "cloud_service_provider": "AWS",
       "maturity": "experimental",
       "notes": "None",
-      "last_updated": "<br><sub><img alt=\"2026-10-15\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--10--15-f97316?style=flat\" title=\"2026-10-15\" /></sub>",
-      "open_issues": 6,
-      "branches": 7,
-      "open_prs": 5,
+      "last_updated": "<br><sub><img alt=\"2026-12-31\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--12--31-22c55e?style=flat\" title=\"2026-12-31\" /></sub>",
+      "open_issues": 1,
+      "branches": 2,
+      "open_prs": 0,
       "latest_release_tag": null,
-      "size_mb": "427 KB"
+      "size_mb": "559 KB"
     },
     {
       "name": "cfn-nested-aws-agentcore-runtime",
