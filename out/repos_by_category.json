@@ -786,7 +786,7 @@
       "branches": 1,
       "open_prs": 0,
       "latest_release_tag": null,
-      "size_mb": "605 KB"
+      "size_mb": "791 KB"
     },
     {
       "name": "cfn-nested-aws-agentcore-memory",
@@ -797,9 +797,9 @@
       "maturity": "experimental",
       "notes": "None",
       "last_updated": "<br><sub><img alt=\"2026-12-03\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--12--03-eab308?style=flat\" title=\"2026-12-03\" /></sub>",
-      "open_issues": 5,
-      "branches": 6,
-      "open_prs": 5,
+      "open_issues": 0,
+      "branches": 1,
+      "open_prs": 0,
       "latest_release_tag": null,
       "size_mb": "606 KB"
     },
@@ -816,7 +816,7 @@
       "branches": 1,
       "open_prs": 0,
       "latest_release_tag": null,
-      "size_mb": "605 KB"
+      "size_mb": "797 KB"
     },
     {
       "name": "cfn-nested-aws-agentcore-policy",
@@ -831,7 +831,7 @@
       "branches": 1,
       "open_prs": 0,
       "latest_release_tag": null,
-      "size_mb": "606 KB"
+      "size_mb": "737 KB"
     },
     {
       "name": "cfn-nested-aws-agentcore-browser",
