@@ -217,6 +217,21 @@
   ],
   "4 - AWS ClodFormation Nested Stack Template (Complete)": [
     {
+      "name": "cloudformation-template",
+      "html_url": "https://github.com/subhamay-bhattacharyya-cfn/cloudformation-template",
+      "description": "\u2705 AWS CloudFormation template repository with CLAUDE.md documentation and integrated Claude skills for infrastructure-as-code generation. Provides a structured foundation for building reusable CloudFormation templates with AI-assisted code generation, validation, and documentation workflows.",
+      "status": "Complete",
+      "cloud_service_provider": "AWS",
+      "maturity": "production",
+      "notes": "_",
+      "last_updated": "<br><sub><img alt=\"2026-12-10\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--12--10-eab308?style=flat\" title=\"2026-12-10\" /></sub>",
+      "open_issues": 0,
+      "branches": 1,
+      "open_prs": 0,
+      "latest_release_tag": "Rel",
+      "size_mb": "632 KB"
+    },
+    {
       "name": "cfn-nested-aws-s3-bucket",
       "html_url": "https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-s3-bucket",
       "description": "\u2705 AWS CloudFormation nested stack template for provisioning production-grade S3 buckets with configurable encryption, versioning, lifecycle policies, access logging, and comprehensive tagging support.",
@@ -259,7 +274,7 @@
       "branches": 1,
       "open_prs": 0,
       "latest_release_tag": "Rel",
-      "size_mb": "847 KB"
+      "size_mb": "867 KB"
     },
     {
       "name": "cfn-nested-aws-dynamodb-table",
@@ -696,7 +711,7 @@
       "branches": 2,
       "open_prs": 0,
       "latest_release_tag": null,
-      "size_mb": "802 KB"
+      "size_mb": "808 KB"
     },
     {
       "name": "cfn-nested-aws-glue-etl-job",
@@ -1533,7 +1548,7 @@
       "description": "\u2705 Shared AWS Lambda layer providing boto3 helpers for S3, DynamoDB, SNS and SQS, with cached clients, retry and timeout defaults, and Decimal-aware JSON serialization. Packaged with a build script and deployed via CloudFormation, with a GitHub Actions workflow that publishes a new layer version for each environment, such as dev or prod.",
       "status": "Complete",
       "cloud_service_provider": "AWS",
-      "maturity": "beta",
+      "maturity": "production",
       "notes": "Not Available",
       "last_updated": "<br><sub><img alt=\"2026-12-28\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--12--28-22c55e?style=flat\" title=\"2026-12-28\" /></sub>",
       "open_issues": 0,
@@ -1541,38 +1556,6 @@
       "open_prs": 0,
       "latest_release_tag": "Rel",
       "size_mb": "17.41 MB"
-    }
-  ],
-  "8 - Template Repository": [
-    {
-      "name": "cloudformation-template",
-      "html_url": "https://github.com/subhamay-bhattacharyya-cfn/cloudformation-template",
-      "description": "\u2705 AWS CloudFormation template repository with CLAUDE.md documentation and integrated Claude skills for infrastructure-as-code generation. Provides a structured foundation for building reusable CloudFormation templates with AI-assisted code generation, validation, and documentation workflows.",
-      "status": "Complete",
-      "cloud_service_provider": "AWS",
-      "maturity": "production",
-      "notes": "_",
-      "last_updated": "<br><sub><img alt=\"2026-12-10\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--12--10-eab308?style=flat\" title=\"2026-12-10\" /></sub>",
-      "open_issues": 0,
-      "branches": 1,
-      "open_prs": 0,
-      "latest_release_tag": "Rel",
-      "size_mb": "632 KB"
-    },
-    {
-      "name": "cfn-nested-aws-ha-multi-az-vpc-subnets",
-      "html_url": "https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-ha-multi-az-vpc-subnets",
-      "description": "\ud83c\udfd7\ufe0f Highly available multi-AZ VPC foundation with 2 public and 4 private subnets spanning multiple availability zones. Enables cross-AZ redundancy, automatic failover, and enterprise-grade resilience for mission-critical AWS workloads requiring zero-downtime deployments and disaster recovery. \u274c marked for deletion",
-      "status": "In Progress",
-      "cloud_service_provider": "AWS",
-      "maturity": "experimental",
-      "notes": "None",
-      "last_updated": "<br><sub><img alt=\"2026-10-09\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--10--09-f97316?style=flat\" title=\"2026-10-09\" /></sub>",
-      "open_issues": 7,
-      "branches": 8,
-      "open_prs": 6,
-      "latest_release_tag": null,
-      "size_mb": "532 KB"
     }
   ],
   "9 - Uncatrgorised": [
@@ -1986,9 +1969,7 @@
       "open_prs": 0,
       "latest_release_tag": null,
       "size_mb": "180 KB"
-    }
-  ],
-  "Amazon Web Services - CloudFormation": [
+    },
     {
       "name": "aws-api-gateway-workshop",
       "html_url": "https://github.com/subhamay-bhattacharyya/aws-api-gateway-workshop",
@@ -2148,6 +2129,21 @@
       "open_prs": 0,
       "latest_release_tag": null,
       "size_mb": "270 KB"
+    },
+    {
+      "name": "cfn-nested-aws-ha-multi-az-vpc-subnets",
+      "html_url": "https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-ha-multi-az-vpc-subnets",
+      "description": "\ud83c\udfd7\ufe0f Highly available multi-AZ VPC foundation with 2 public and 4 private subnets spanning multiple availability zones. Enables cross-AZ redundancy, automatic failover, and enterprise-grade resilience for mission-critical AWS workloads requiring zero-downtime deployments and disaster recovery. \u274c marked for deletion",
+      "status": "In Progress",
+      "cloud_service_provider": "AWS",
+      "maturity": "experimental",
+      "notes": "None",
+      "last_updated": "<br><sub><img alt=\"2026-10-09\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--10--09-f97316?style=flat\" title=\"2026-10-09\" /></sub>",
+      "open_issues": 7,
+      "branches": 8,
+      "open_prs": 6,
+      "latest_release_tag": null,
+      "size_mb": "532 KB"
     }
   ],
   "Zero To Cloud: AWS Cloud AI/ML Engineer Projects": [
