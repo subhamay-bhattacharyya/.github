@@ -217,21 +217,6 @@
   ],
   "4 - AWS ClodFormation Nested Stack Template (Complete)": [
     {
-      "name": "cloudformation-template",
-      "html_url": "https://github.com/subhamay-bhattacharyya-cfn/cloudformation-template",
-      "description": "\u2705 AWS CloudFormation template repository with CLAUDE.md documentation and integrated Claude skills for infrastructure-as-code generation. Provides a structured foundation for building reusable CloudFormation templates with AI-assisted code generation, validation, and documentation workflows.",
-      "status": "Complete",
-      "cloud_service_provider": "AWS",
-      "maturity": "production",
-      "notes": "_",
-      "last_updated": "<br><sub><img alt=\"2026-12-10\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--12--10-eab308?style=flat\" title=\"2026-12-10\" /></sub>",
-      "open_issues": 0,
-      "branches": 1,
-      "open_prs": 0,
-      "latest_release_tag": "Rel",
-      "size_mb": "632 KB"
-    },
-    {
       "name": "cfn-nested-aws-s3-bucket",
       "html_url": "https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-s3-bucket",
       "description": "\u2705 AWS CloudFormation nested stack template for provisioning production-grade S3 buckets with configurable encryption, versioning, lifecycle policies, access logging, and comprehensive tagging support.",
@@ -364,7 +349,7 @@
       "branches": 1,
       "open_prs": 0,
       "latest_release_tag": "Rel",
-      "size_mb": "547 KB"
+      "size_mb": "558 KB"
     },
     {
       "name": "cfn-nested-aws-kinesis-data-stream",
@@ -667,6 +652,21 @@
       "size_mb": "36 KB"
     },
     {
+      "name": "cfn-nested-aws-waf-web-acl",
+      "html_url": "https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-waf-web-acl",
+      "description": "\u2705 Reusable CloudFormation nested stack template for provisioning an AWS WAFv2 web ACL for Amazon CloudFront, with per-IP rate limiting, AWS managed rule groups for common exploits, known bad inputs, SQL injection, IP reputation and anonymous IPs, optional Bot Control, and CloudWatch metrics. Must be deployed in us-east-1.",
+      "status": "Complete",
+      "cloud_service_provider": "AWS",
+      "maturity": "production",
+      "notes": "None",
+      "last_updated": "<br><sub><img alt=\"2027-01-01\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2027--01--01-22c55e?style=flat\" title=\"2027-01-01\" /></sub>",
+      "open_issues": 1,
+      "branches": 2,
+      "open_prs": 0,
+      "latest_release_tag": null,
+      "size_mb": "25 KB"
+    },
+    {
       "name": "cfn-nested-aws-api-gateway-http-api-custom-domain",
       "html_url": "https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-api-gateway-http-api-custom-domain",
       "description": "\u2705 Nested AWS CloudFormation templates that deploy an Amazon API Gateway HTTP API with a custom domain name. A root stack orchestrates modular child stacks for the HTTP API, routes and stages, ACM certificate, API mappings, and Route 53 DNS records, giving you a reusable, parameterized foundation for secure, production-ready serverless APIs on AWS.",
@@ -877,21 +877,6 @@
       "open_prs": 0,
       "latest_release_tag": null,
       "size_mb": "27 KB"
-    },
-    {
-      "name": "cfn-nested-aws-waf-web-acl",
-      "html_url": "https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-waf-web-acl",
-      "description": "\ud83c\udfd7\ufe0f Reusable CloudFormation nested stack template for provisioning an AWS WAFv2 web ACL for Amazon CloudFront, with per-IP rate limiting, AWS managed rule groups for common exploits, known bad inputs, SQL injection, IP reputation and anonymous IPs, optional Bot Control, and CloudWatch metrics. Must be deployed in us-east-1.",
-      "status": "In Progress",
-      "cloud_service_provider": "AWS",
-      "maturity": "experimental",
-      "notes": "None",
-      "last_updated": "<br><sub><img alt=\"2026-12-26\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--12--26-22c55e?style=flat\" title=\"2026-12-26\" /></sub>",
-      "open_issues": 1,
-      "branches": 1,
-      "open_prs": 0,
-      "latest_release_tag": null,
-      "size_mb": "25 KB"
     },
     {
       "name": "cfn-nested-aws-guard-duty",
@@ -1556,6 +1541,23 @@
       "open_prs": 0,
       "latest_release_tag": "Rel",
       "size_mb": "17.41 MB"
+    }
+  ],
+  "8 - Template Repository": [
+    {
+      "name": "cloudformation-template",
+      "html_url": "https://github.com/subhamay-bhattacharyya-cfn/cloudformation-template",
+      "description": "\u2705 AWS CloudFormation template repository with CLAUDE.md documentation and integrated Claude skills for infrastructure-as-code generation. Provides a structured foundation for building reusable CloudFormation templates with AI-assisted code generation, validation, and documentation workflows.",
+      "status": "Complete",
+      "cloud_service_provider": "AWS",
+      "maturity": "production",
+      "notes": "_",
+      "last_updated": "<br><sub><img alt=\"2026-12-10\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--12--10-eab308?style=flat\" title=\"2026-12-10\" /></sub>",
+      "open_issues": 0,
+      "branches": 1,
+      "open_prs": 0,
+      "latest_release_tag": "Rel",
+      "size_mb": "632 KB"
     }
   ],
   "9 - Uncatrgorised": [
