@@ -846,7 +846,7 @@
       "branches": 1,
       "open_prs": 0,
       "latest_release_tag": null,
-      "size_mb": "605 KB"
+      "size_mb": "862 KB"
     },
     {
       "name": "cfn-nested-aws-cognito-user-pool",
