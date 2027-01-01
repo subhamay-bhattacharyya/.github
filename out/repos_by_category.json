@@ -375,9 +375,9 @@
       "maturity": "production",
       "notes": "None",
       "last_updated": "<br><sub><img alt=\"2026-12-31\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--12--31-22c55e?style=flat\" title=\"2026-12-31\" /></sub>",
-      "open_issues": 0,
-      "branches": 1,
-      "open_prs": 0,
+      "open_issues": 2,
+      "branches": 2,
+      "open_prs": 1,
       "latest_release_tag": "Rel",
       "size_mb": "591 KB"
     },
@@ -660,10 +660,10 @@
       "maturity": "production",
       "notes": "None",
       "last_updated": "<br><sub><img alt=\"2027-01-01\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2027--01--01-22c55e?style=flat\" title=\"2027-01-01\" /></sub>",
-      "open_issues": 1,
-      "branches": 2,
+      "open_issues": 0,
+      "branches": 1,
       "open_prs": 0,
-      "latest_release_tag": null,
+      "latest_release_tag": "Rel",
       "size_mb": "36 KB"
     },
     {
