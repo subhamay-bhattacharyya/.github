@@ -16,6 +16,21 @@
       "size_mb": "189 KB"
     },
     {
+      "name": "aws-secure-website-oac-waf",
+      "html_url": "https://github.com/subhamay-bhattacharyya/aws-secure-website-oac-waf",
+      "description": "\u2705  Secure, serverless static website hosted on AWS S3 with CloudFront, Origin Access Control, and HTTPS enforced. Protected by AWS WAF against SQLi, XSS, bots, and malicious traffic, with least-privilege IAM policies across all resources. CloudWatch and CloudTrail provide full logging, monitoring, and anomaly detection.",
+      "status": "Release Pending",
+      "cloud_service_provider": "AWS",
+      "maturity": "stable",
+      "notes": "Created - S3, CloudFront<br>\ud83d\udd39 Secure Web Hosting on AWS: S3, CloudFront & WAF",
+      "last_updated": "<br><sub><img alt=\"2027-01-01\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2027--01--01-22c55e?style=flat\" title=\"2027-01-01\" /></sub>",
+      "open_issues": 1,
+      "branches": 2,
+      "open_prs": 0,
+      "latest_release_tag": null,
+      "size_mb": "133 KB"
+    },
+    {
       "name": "aws-image-labels-generator",
       "html_url": "https://github.com/subhamay-bhattacharyya/aws-image-labels-generator",
       "description": "\u2705  Python-based image labeling application using Amazon Rekognition and S3. Automatically detects and labels objects in images through AWS Rekognition API. Includes CLI setup, configuration, and batch image processing capabilities.",
@@ -34,9 +49,9 @@
       "name": "aws-cloud-dictionary",
       "html_url": "https://github.com/subhamay-bhattacharyya/aws-cloud-dictionary",
       "description": "\u2705 A serverless cloud terminology search application built with AWS services.  Users can search for and learn cloud technology definitions.  Features React frontend hosted on Amplify, Lambda-powered API,  API Gateway routing, and DynamoDB persistence.",
-      "status": "Complete",
+      "status": "Release Pending",
       "cloud_service_provider": "AWS",
-      "maturity": "production",
+      "maturity": "stable",
       "notes": "_<br>\ud83d\udd39 Serverless Cloud Dictionary Application",
       "last_updated": "<br><sub><img alt=\"2026-12-24\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--12--24-eab308?style=flat\" title=\"2026-12-24\" /></sub>",
       "open_issues": 0,
@@ -76,21 +91,6 @@
       "open_prs": 0,
       "latest_release_tag": null,
       "size_mb": "110 KB"
-    },
-    {
-      "name": "aws-secure-website-oac-waf",
-      "html_url": "https://github.com/subhamay-bhattacharyya/aws-secure-website-oac-waf",
-      "description": "\ud83c\udfd7\ufe0f \ud83d\udccc  Secure, serverless static website hosted on AWS S3 with CloudFront, Origin Access Control, and HTTPS enforced. Protected by AWS WAF against SQLi, XSS, bots, and malicious traffic, with least-privilege IAM policies across all resources. CloudWatch and CloudTrail provide full logging, monitoring, and anomaly detection.",
-      "status": "In Progress",
-      "cloud_service_provider": "AWS",
-      "maturity": "experimental",
-      "notes": "Created - S3, CloudFront<br>\ud83d\udd39 Secure Web Hosting on AWS: S3, CloudFront & WAF",
-      "last_updated": "<br><sub><img alt=\"2026-12-30\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--12--30-22c55e?style=flat\" title=\"2026-12-30\" /></sub>",
-      "open_issues": 1,
-      "branches": 2,
-      "open_prs": 0,
-      "latest_release_tag": null,
-      "size_mb": "133 KB"
     },
     {
       "name": "aws-event-announcement-system",
@@ -335,6 +335,21 @@
       "open_prs": 0,
       "latest_release_tag": "Rel",
       "size_mb": "596 KB"
+    },
+    {
+      "name": "cfn-nested-aws-glue-catalog",
+      "html_url": "https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-glue-catalog",
+      "description": "\ud83c\udfd7\ufe0f Reusable CloudFormation template that provisions an AWS Glue Data Catalog for organizing and managing metadata about datasets across your data lake.",
+      "status": "Complete",
+      "cloud_service_provider": "AWS",
+      "maturity": "production",
+      "notes": "None",
+      "last_updated": "<br><sub><img alt=\"2026-12-31\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--12--31-22c55e?style=flat\" title=\"2026-12-31\" /></sub>",
+      "open_issues": 0,
+      "branches": 1,
+      "open_prs": 0,
+      "latest_release_tag": null,
+      "size_mb": "683 KB"
     },
     {
       "name": "cfn-nested-aws-glue-database",
@@ -683,21 +698,6 @@
     }
   ],
   "5 - AWS ClodFormation Nested Stack Template (In Progress)": [
-    {
-      "name": "cfn-nested-aws-glue-catalog",
-      "html_url": "https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-glue-catalog",
-      "description": "\ud83c\udfd7\ufe0f Reusable CloudFormation template that provisions an AWS Glue Data Catalog for organizing and managing metadata about datasets across your data lake.",
-      "status": "In Progress",
-      "cloud_service_provider": "AWS",
-      "maturity": "experimental",
-      "notes": "None",
-      "last_updated": "<br><sub><img alt=\"2026-12-31\" src=\"https://img.shields.io/badge/%F0%9F%93%86-2026--12--31-22c55e?style=flat\" title=\"2026-12-31\" /></sub>",
-      "open_issues": 1,
-      "branches": 1,
-      "open_prs": 0,
-      "latest_release_tag": null,
-      "size_mb": "683 KB"
-    },
     {
       "name": "cfn-nested-aws-glue-crawler",
       "html_url": "https://github.com/subhamay-bhattacharyya-cfn/cfn-nested-aws-glue-crawler",
